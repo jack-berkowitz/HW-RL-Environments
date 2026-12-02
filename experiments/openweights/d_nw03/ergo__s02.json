@@ -1,0 +1,61 @@
+{
+ "task": "d_nw03_axis_switch_oq",
+ "task_short": "d_nw03",
+ "kind": "design",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 2,
+ "expected_module": "axis_switch_oq",
+ "prompt_sha256": "c122b21223dec5619fe9bc700fe151fe284fa8480a3d88d8225fd6dedc5f0d4d",
+ "task_text_hash": "f621889159c58a9d",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T04:35:10Z",
+ "finished_utc": "2026-12-02T04:41:03Z",
+ "status": "truncated",
+ "finish_reason": "length",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796186111-OhRYDAR8FdJe28majRUZ",
+ "usage": {
+  "prompt_tokens": 6188,
+  "completion_tokens": 131072,
+  "total_tokens": 137260,
+  "cost": 0.39340552,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 6184,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.39340552,
+   "upstream_inference_prompt_cost": 0.00018952,
+   "upstream_inference_completions_cost": 0.393216
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 131072,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "",
+ "reasoning": "**Planning the module.**\n\n<!-- -->**Analyzing frame-level design.**\n\n<!-- -->**Checking frame-level design details.**\n\n<!-- -->**Planning arbitration logic.**\n\n<!-- -->**Checking arbitration edge cases.**\n\n<!-- -->**Planning the module design.**\n\n<!-- -->**Designing arbitration logic.**\n\n<!-- -->**Checking arbitration edge cases.**\n\n<!-- -->**Planning arbitration logic.**\n\n<!-- -->**Checking arbitration edge cases.**\n\n<!-- -->**Checking Verilator width warnings.**\n\n<!-- -->**Checking reset and deadlock risks.**\n\n<!-- -->**Checking Verilator width warnings.**\n\n<!-- -->**Checking reset semantics.**\n\n<!-- -->**Reviewing implementation details.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking design assumptions.**\n\n<!-- -->**Reviewing timing assumptions.**\n\n<!-- -->**Checking timing and design.**\n\n<!-- -->**Reviewing edge cases.**\n\n<!-- -->**Verifying timing assumptions.**\n\n<!-- -->**Checking arbitration edge cases.**\n\n<!-- -->**Verifying arbitration fairness.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Reviewing the implementation.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Verifying design invariants.**\n\n<!-- -->**Reviewing reset handling.**\n\n<!-- -->**Checking reset and throughput.**\n\n<!-- -->**Reviewing reset and deadlock.**\n\n<!-- -->**Checking reset and deadlock.**\n\n<!-- -->**Planning reset gating.**\n\n<!-- -->**Checking reset gating details.**\n\n<!-- -->**Checking Verilator width rules.**\n\n<!-- -->**Checking Verilator width warnings.**\n\n<!-- -->**Planning the arbitration logic.**\n\n<!-- -->**Checking Verilator width rules.**\n\n<!-- -->**Planning arbitration implementation.**\n\n<!-- -->**Comparing implementation approaches.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking implementation details.**\n\n<!-- -->**Planning the verification test.**\n\n<!-- -->**Checking frame wrapping.**\n\n<!-- -->**Checking frame wrapping edge cases.**\n\n<!-- -->**Verifying frame-level invariants.**\n\n<!-- -->**Reviewing memory layout options.**\n\n<!-- -->**Verifying design correctness.**\n\n<!-- -->**Reviewing synthesis details.**\n\n<!-- -->**Checking synthesis details.**\n\n<!-- -->**Reviewing design edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Reviewing design edge cases.**\n\n<!-- -->**Planning final implementation details.**\n\n<!-- -->**Checking design edge cases.**\n\n<!-- -->**Planning final implementation.**\n\n<!-- -->**Drafting the implementation.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing implementation details.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Evaluating store-and-forward tradeoffs.**\n\n<!-- -->**Verifying cut-through behavior.**\n\n<!-- -->**Checking frame boundary invariants.**\n\n<!-- -->**Reviewing design assumptions.**\n\n<!-- -->**Checking design assumptions.**\n\n<!-- -->**Verifying simulation behavior.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing design tradeoffs.**\n\n<!-- -->**Checking design correctness.**\n\n<!-- -->**Reviewing edge cases.**\n\n<!-- -->**Checking design assumptions.**\n\n<!-- -->**Planning memory architecture.**\n\n<!-- -->**Checking design assumptions.**\n\n<!-- -->**Planning memory architecture.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Designing the memory architecture.**\n\n<!-- -->**Verifying slot allocation.**\n\n<!-- -->**Analyzing slot arbitration.**\n\n<!-- -->**Analyzing slot count logic.**\n\n<!-- -->**Verifying frame-count logic.**\n\n<!-- -->**Simplifying the frame-start logic.**\n\n<!-- -->**Verifying the frame-start logic.**\n\n<!-- -->**Simplifying the frame-start logic.**\n\n<!-- -->**Reviewing edge cases.**\n\n<!-- -->**Checking implementation details.**\n\n<!-- -->Drafted a store-and-forward per-output FIFO design with round-robin arbitration, pending verification.",
+ "cost_usd": 0.39340552
+}

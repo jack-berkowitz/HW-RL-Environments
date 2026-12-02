@@ -1,0 +1,61 @@
+{
+ "task": "d_ai01_fp16_gemm_array",
+ "task_short": "d_ai01",
+ "kind": "design",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 2,
+ "expected_module": "fp16_gemm_array",
+ "prompt_sha256": "8c94e488bf1d9eaaabb1d9913d0dc2de43e689eebad41c79fad12ece81ded989",
+ "task_text_hash": "b62c72cf684c1eff",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T02:52:53Z",
+ "finished_utc": "2026-12-02T02:59:05Z",
+ "status": "truncated",
+ "finish_reason": "length",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796179973-8sa54F1nSB2sImKaDKkl",
+ "usage": {
+  "prompt_tokens": 13578,
+  "completion_tokens": 131072,
+  "total_tokens": 144650,
+  "cost": 0.45120625,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 13574,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.45120625,
+   "upstream_inference_prompt_cost": 0.01866865,
+   "upstream_inference_completions_cost": 0.4325376
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 131072,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "",
+ "reasoning": "**Planning the implementation.**\n\n<!-- -->**Checking pipeline timing.**\n\n<!-- -->**Planning pipeline timing.**\n\n<!-- -->**Planning FMA implementation.**\n\n<!-- -->**Evaluating exact arithmetic design.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Evaluating pipeline latency.**\n\n<!-- -->**Planning the FMA pipeline.**\n\n<!-- -->**Designing the FMA algorithm.**\n\n<!-- -->**Analyzing rounding edge cases.**\n\n<!-- -->**Planning the FMA implementation.**\n\n<!-- -->**Checking flush timing.**\n\n<!-- -->**Planning flush handling.**\n\n<!-- -->**Planning rounding and zero handling.**\n\n<!-- -->**Planning rounding implementation.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Planning rounding and overflow logic.**\n\n<!-- -->**Verifying timing and compatibility.**\n\n<!-- -->**Planning the pipeline implementation.**\n\n<!-- -->**Planning the arithmetic logic.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Reviewing rounding and overflow behavior.**\n\n<!-- -->**Verifying rounding and edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking timing assumptions.**\n\n<!-- -->**Checking reset behavior.**\n\n<!-- -->**Verifying reset and flush behavior.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Verifying rounding examples.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Planning rounding implementation.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Planning rounding implementation.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Planning rounding logic.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Planning rounding logic.**\n\n<!-- -->**Designing rounding edge cases.**\n\n<!-- -->**Checking rounding correctness.**\n\n<!-- -->**Analyzing rounding edge cases.**\n\n<!-- -->**Checking rounding precision.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Planning sticky-bit handling.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Planning rounding edge cases.**\n\n<!-- -->**Planning edge-case handling.**\n\n<!-- -->**Planning implementation details.**\n\n<!-- -->**Designing the FMA module.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Verifying rounding edge cases.**\n\n<!-- -->**Planning reset handling.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Reviewing edge cases.**\n\n<!-- -->**Testing edge cases.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Drafting the implementation.**\n\n<!-- -->**Reviewing implementation details.**\n\n<!-- -->**Planning rounding logic.**\n\n<!-- -->**Writing rounding logic.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning the rounding logic.**\n\n<!-- -->**Verifying pipeline timing.**\n\n<!-- -->**Reviewing pipeline edge cases.**\n\n<!-- -->**Verifying pipeline timing.**\n\n<!-- -->**Reviewing edge cases.**\n\n<!-- -->**Checking pipeline timing.**\n\n<!-- -->**Checking pipeline edge cases.**\n\n<!-- -->**Reviewing implementation details.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking implementation details.**\n\n<!-- -->**Verifying implementation details.**\n\n<!-- -->**Analyzing rounding edge cases.**\n\n<!-- -->**Planning rounding fix.**\n\n<!-- -->**Analyzing rounding edge cases.**\n\n<!-- -->**Planning rounding fix.**\n\n<!-- -->**Analyzing rounding edge cases.**\n\n<!-- -->**Planning rounding fix.**\n\n<!-- -->**Analyzing rounding edge cases.**\n\n<!-- -->**Planning rounding alignment fix.**\n\n<!-- -->**Refining rounding edge cases.**\n\n<!-- -->**Checking overflow thresholds.**\n\n<!-- -->**Verifying rounding logic.**\n\n<!-- -->**Planning the alignment update.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing rounding edge cases.**\n\n<!-- -->**Planning synthesis optimizations.**\n\n<!-- -->**Planning synthesis implementation.**\n\n<!-- -->**Reviewing synthesis tradeoffs.**\n\n<!-- -->**Checking synthesis details.**\n\n<!-- -->**Planning implementation details.**\n\n<!-- -->**Checking implementation details.**\n\n<!-- -->**Reviewing edge cases.**\n\n<!-- -->**Verifying rounding logic.**\n\n<!-- -->**Reviewing edge-case handling.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->Designed a pipelined fused multiply-add implementation with exact alignment and rounding, but implementation and testing remain unverified.",
+ "cost_usd": 0.45120625
+}

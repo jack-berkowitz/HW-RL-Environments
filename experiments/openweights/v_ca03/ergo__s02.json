@@ -1,0 +1,61 @@
+{
+ "task": "v_ca03_axi_iw_converter",
+ "task_short": "v_ca03",
+ "kind": "verification",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 2,
+ "expected_module": "id_width_conv_tb",
+ "prompt_sha256": "2d7266671085771c7d27af90544a61338288f94ff02158dc7667b949475910af",
+ "task_text_hash": "5e1adba7cce23c3a",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T03:06:09Z",
+ "finished_utc": "2026-12-02T03:12:15Z",
+ "status": "truncated",
+ "finish_reason": "length",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796180769-YdvtahMEChMTshQQP8oY",
+ "usage": {
+  "prompt_tokens": 6294,
+  "completion_tokens": 131072,
+  "total_tokens": 137366,
+  "cost": 0.4010825,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 6290,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.4010825,
+   "upstream_inference_prompt_cost": 0.0078665,
+   "upstream_inference_completions_cost": 0.393216
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 131072,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "",
+ "reasoning": "**Designing the testbench.**\n\n<!-- -->**Planning the test phases.**\n\n<!-- -->**Planning testbench timing.**\n\n<!-- -->**Planning testbench monitoring.**\n\n<!-- -->**Planning transaction monitoring.**\n\n<!-- -->**Planning transaction monitor checks.**\n\n<!-- -->**Planning monitor response checks.**\n\n<!-- -->**Planning reset handling.**\n\n<!-- -->**Planning reset and test handling.**\n\n<!-- -->**Planning reset and test scenarios.**\n\n<!-- -->**Planning boundary read tests.**\n\n<!-- -->**Planning read boundary test logic.**\n\n<!-- -->**Planning read test scenarios.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test implementation.**\n\n<!-- -->**Planning test flow details.**\n\n<!-- -->**Planning monitor edge-case handling.**\n\n<!-- -->**Planning test helper details.**\n\n<!-- -->**Planning test sequence.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test implementation details.**\n\n<!-- -->**Checking test timing.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Checking timing constraints.**\n\n<!-- -->**Reviewing test constraints.**\n\n<!-- -->**Planning test timing.**\n\n<!-- -->**Checking test timing details.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Planning testbench implementation details.**\n\n<!-- -->**Planning monitor implementation.**\n\n<!-- -->**Reviewing monitor edge cases.**\n\n<!-- -->**Planning the testbench implementation.**\n\n<!-- -->**Planning monitor and response logic.**\n\n<!-- -->**Planning response and arbitration logic.**\n\n<!-- -->**Reviewing arbitration logic.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test task details.**\n\n<!-- -->**Checking test scenarios.**\n\n<!-- -->**Planning boundary tests.**\n\n<!-- -->**Planning read boundary tests.**\n\n<!-- -->**Planning write boundary tests.**\n\n<!-- -->**Checking test scenarios.**\n\n<!-- -->**Reviewing test timing logic.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Checking test edge cases.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Checking test scenarios.**\n\n<!-- -->**Reviewing testbench correctness.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Checking testbench edge cases.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Planning the testbench.**\n\n<!-- -->**Reviewing testbench details.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Checking testbench edge cases.**\n\n<!-- -->**Reviewing reset and handshake behavior.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Planning the testbench.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Checking testbench timing.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Planning testbench fixes.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Checking handshake timing.**\n\n<!-- -->**Reviewing handshake edge cases.**\n\n<!-- -->**Planning edge-case checks.**\n\n<!-- -->**Planning test sequence details.**\n\n<!-- -->**Reviewing test handshake logic.**\n\n<!-- -->**Planning additional test cases.**\n\n<!-- -->**Planning additional boundary tests.**\n\n<!-- -->**Planning boundary test changes.**\n\n<!-- -->**Planning boundary test enhancements.**\n\n<!-- -->**Planning boundary test cases.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Planning monitor and test logic.**\n\n<!-- -->**Planning monitor and test implementation.**\n\n<!-- -->**Planning transaction model changes.**\n\n<!-- -->**Planning transaction model implementation.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test sequence.**\n\n<!-- -->**Planning reset test sequence.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Planning testbench verification.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Checking testbench edge cases.**\n\n<!-- -->**Reviewing testbench assumptions.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Checking monitor assumptions.**\n\n<!-- -->**Reviewing reset handling.**\n\n<!-- -->**Reviewing reset edge cases.**\n\n<!-- -->**Reviewing handshake edge cases.**\n\n<!-- -->**Planning testbench changes.**\n\n<!-- -->**Planning read test changes.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Planning test adjustments.**\n\n<!-- -->**Planning test adaptation.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Planning test adaptations.**\n\n<!-- -->**Checking test edge cases.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Reviewing test race conditions.**\n\n<!-- -->**Planning test timing fixes.**\n\n<!-- -->**Reviewing test timing assumptions.**\n\n<!-- -->**Checking testbench race conditions.**\n\n<!-- -->**Reviewing testbench race conditions.**\n\n<!-- -->**Planning testbench timing fixes.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Reviewing testbench assumptions.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Planning testbench changes.**\n\n<!-- -->**Planning testbench fixes.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Planning testbench fixes.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Reviewing testbench assumptions.**\n\n<!-- -->**Planning testbench timing fixes.**\n\n<!-- -->**Reviewing testbench timing assumptions.**\n\n<!-- -->**Checking testbench edge cases.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing testbench assumptions.**\n\n<!-- -->**Checking testbench edge cases.**\n\n<!-- -->**Reviewing testbench assumptions.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Reviewing transaction logic.**\n\n<!-- -->**Reviewing testbench assumptions.**\n\n<!-- -->**Reviewing transaction logic.**\n\n<!-- -->**Checking transaction edge cases.**\n\n<!-- -->**Reviewing testbench assumptions.**\n\n<!-- -->**Reviewing Verilator warnings.**\n\n<!-- -->**Checking Verilator compatibility.**\n\n<!-- -->**Reviewing Verilator warnings.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Reviewing potential test failures.**\n\n<!-- -->**Checking test edge cases.**\n\n<!-- -->**Reviewing potential false failures.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->Drafted a Verilator testbench design with directed faults and a central monitor.",
+ "cost_usd": 0.4010825
+}

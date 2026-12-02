@@ -1,0 +1,21 @@
+{
+  "all_passed": "false",
+  "conformant_accepted": "5/5",
+  "did_not_compile": "0",
+  "discriminates": "true",
+  "faults_caught": "10/13",
+  "faults_hung": "0",
+  "gate_mutant_verdict": "FAIL",
+  "git_sha": "e9a0f9e64cd27d106739f50d7fcd65e834804608-dirty",
+  "golden_accepted": "PASS",
+  "kind": "sim",
+  "kind_note": "verification: per-mutant results are in the log; a rate is not reported",
+  "label": "ergo__s01",
+  "second_dut_accepted": "PASS",
+  "status": "rejected",
+  "submission": "experiments/openweights/v_dsp02/ergo__s01.sv",
+  "submission_sha256_16": "9223b2cd152668e2",
+  "task": "v_dsp02_fp_noncomp",
+  "task_text_hash": "0d8119950359c940",
+  "timestamp_utc": "2026-12-02T04:57:52Z"
+}

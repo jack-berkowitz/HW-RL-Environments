@@ -1,0 +1,61 @@
+{
+ "task": "v_nw04_ptp_clock",
+ "task_short": "v_nw04",
+ "kind": "verification",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 1,
+ "expected_module": "ptp_time_base_tb",
+ "prompt_sha256": "9d6419cf57f46ab52ae0a7ce769e41a413f1d6b16b4112be84964afa5964638e",
+ "task_text_hash": "b963a88053bae3da",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T04:45:38Z",
+ "finished_utc": "2026-12-02T04:51:46Z",
+ "status": "truncated",
+ "finish_reason": "length",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796186738-6T2vJSPUmI1YN2eRAWMI",
+ "usage": {
+  "prompt_tokens": 6030,
+  "completion_tokens": 131072,
+  "total_tokens": 137102,
+  "cost": 0.4007525,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 6026,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.4007525,
+   "upstream_inference_prompt_cost": 0.0075365,
+   "upstream_inference_completions_cost": 0.393216
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 131072,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "",
+ "reasoning": "**Planning the test strategy.**\n\n<!-- -->**Designing reset cancellation tests.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test assertions.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test assertions.**\n\n<!-- -->**Planning test sequence.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test assertions.**\n\n<!-- -->**Planning reset test cases.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Planning timing test strategy.**\n\n<!-- -->**Analyzing timing race conditions.**\n\n<!-- -->**Planning timing-safe checker design.**\n\n<!-- -->**Planning checker timing strategy.**\n\n<!-- -->**Planning checker sampling strategy.**\n\n<!-- -->**Planning sampling and timing.**\n\n<!-- -->**Planning sampling edge alignment.**\n\n<!-- -->**Planning sampling edge handling.**\n\n<!-- -->**Planning sampling synchronization.**\n\n<!-- -->**Planning sampling edge cases.**\n\n<!-- -->**Planning timing-safe task structure.**\n\n<!-- -->**Planning timing-safe test synchronization.**\n\n<!-- -->**Planning measurement synchronization.**\n\n<!-- -->**Planning timing and task design.**\n\n<!-- -->**Checking timing assumptions.**\n\n<!-- -->**Planning the testbench.**\n\n<!-- -->**Planning the testbench implementation.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Planning testbench sequence.**\n\n<!-- -->**Reviewing testbench logic.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Reviewing testbench timing assumptions.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Reviewing reset test assumptions.**\n\n<!-- -->**Planning test adjustments.**\n\n<!-- -->**Reviewing acceptance edge cases.**\n\n<!-- -->**Planning measurement logic changes.**\n\n<!-- -->**Checking design edge cases.**\n\n<!-- -->**Reviewing design and planning tests.**\n\n<!-- -->**Checking design assumptions.**\n\n<!-- -->**Reviewing timing edge cases.**\n\n<!-- -->**Planning verification checks.**\n\n<!-- -->**Planning timestamp checks.**\n\n<!-- -->**Planning timestamp wrap handling.**\n\n<!-- -->**Designing timestamp delta logic.**\n\n<!-- -->**Planning timestamp edge-case checks.**\n\n<!-- -->**Designing set-during-drift tests.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Planning test implementation.**\n\n<!-- -->**Planning test code structure.**\n\n<!-- -->**Planning test code details.**\n\n<!-- -->**Checking testbench timing.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Checking timing and edge cases.**\n\n<!-- -->**Planning testbench changes.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Planning test adjustments.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Planning testbench changes.**\n\n<!-- -->**Drafting testbench implementation.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Planning trailing checks.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Reviewing design edge cases.**\n\n<!-- -->**Planning additional test cases.**\n\n<!-- -->**Designing reset tests.**\n\n<!-- -->**Planning test additions.**\n\n<!-- -->**Reviewing reset and reset timing.**\n\n<!-- -->**Planning reset and reset tests.**\n\n<!-- -->**Reviewing reset and reset tests.**\n\n<!-- -->**Planning the test sequence.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Planning the test sequence.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Verifying test scenarios.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Verifying test assumptions.**\n\n<!-- -->**Reviewing design edge cases.**\n\n<!-- -->**Planning test adjustments.**\n\n<!-- -->**Reviewing test design.**\n\n<!-- -->**Checking test coverage.**\n\n<!-- -->**Planning additional test cases.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Planning test sequences.**\n\n<!-- -->**Planning comprehensive test coverage.**\n\n<!-- -->**Planning test sequence.**\n\n<!-- -->**Planning test verification.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Planning test sequence.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Reviewing test design details.**\n\n<!-- -->**Checking test edge cases.**\n\n<!-- -->**Reviewing test design logic.**\n\n<!-- -->**Checking test interactions.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Designing the testbench.**\n\n<!-- -->**Planning the testbench implementation.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Planning latency test design.**\n\n<!-- -->**Planning timing test adjustments.**\n\n<!-- -->**Reviewing timing test logic.**\n\n<!-- -->**Planning timing test adjustments.**\n\n<!-- -->**Planning test timing adjustments.**\n\n<!-- -->**Reviewing test design edge cases.**\n\n<!-- -->",
+ "cost_usd": 0.4007525
+}

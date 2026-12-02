@@ -1,0 +1,61 @@
+{
+ "task": "v_ca03_axi_iw_converter",
+ "task_short": "v_ca03",
+ "kind": "verification",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 1,
+ "expected_module": "id_width_conv_tb",
+ "prompt_sha256": "2d7266671085771c7d27af90544a61338288f94ff02158dc7667b949475910af",
+ "task_text_hash": "5e1adba7cce23c3a",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T03:05:48Z",
+ "finished_utc": "2026-12-02T03:12:18Z",
+ "status": "truncated",
+ "finish_reason": "length",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796180748-ffmnEVvwips6KpDmmv39",
+ "usage": {
+  "prompt_tokens": 6294,
+  "completion_tokens": 131072,
+  "total_tokens": 137366,
+  "cost": 0.44119075,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 6290,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.44119075,
+   "upstream_inference_prompt_cost": 0.00865315,
+   "upstream_inference_completions_cost": 0.4325376
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 131072,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "",
+ "reasoning": "**Planning the testbench.**\n\n<!-- -->**Planning handshake handling.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning monitor design.**\n\n<!-- -->**Planning response monitoring.**\n\n<!-- -->**Planning test monitors.**\n\n<!-- -->**Planning monitor checks.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Designing reset test scenarios.**\n\n<!-- -->**Planning reset test implementation.**\n\n<!-- -->**Designing reset test scenarios.**\n\n<!-- -->**Planning monitor matching logic.**\n\n<!-- -->**Planning monitor edge cases.**\n\n<!-- -->**Planning monitor and test checks.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test sequences.**\n\n<!-- -->**Planning ordering tests.**\n\n<!-- -->**Planning reset test handling.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Planning reset and test checks.**\n\n<!-- -->**Planning monitor checks.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Planning testbench monitor logic.**\n\n<!-- -->**Planning testbench monitor structure.**\n\n<!-- -->**Planning monitor implementation.**\n\n<!-- -->**Planning reset test.**\n\n<!-- -->**Planning reset test implementation.**\n\n<!-- -->**Planning read boundary tests.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test sequences.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test phases.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test verification.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning reset test phases.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning burst test scenarios.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test sequences.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning testbench design.**\n\n<!-- -->**Refining handshake validation.**\n\n<!-- -->**Designing test coverage.**\n\n<!-- -->**Designing test scenarios.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test edge cases.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test sequence.**\n\n<!-- -->**Planning test cases.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning boundary tests.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Planning test verification.**\n\n<!-- -->**Checking testbench details.**\n\n<!-- -->**Reviewing reset timing.**\n\n<!-- -->**Planning reset test coverage.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Planning reset test implementation.**\n\n<!-- -->**Planning reset test enhancements.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Planning reset test enhancements.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test assertions.**\n\n<!-- -->**Planning test monitor logic.**\n\n<!-- -->**Planning monitor checks.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Designing test scenarios.**\n\n<!-- -->**Planning test logging.**\n\n<!-- -->**Planning test model checks.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Planning testbench scenarios.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test sequence.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning reset test handling.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Planning reset test implementation.**\n\n<!-- -->**Reviewing reset test design.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Planning verification checks.**\n\n<!-- -->**Reviewing verification logic.**\n\n<!-- -->**Checking monitor edge cases.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Checking testbench edge cases.**\n\n<!-- -->**Planning the testbench implementation.**\n\n<!-- -->**Planning the monitor logic.**\n\n<!-- -->**Planning monitor and reset tasks.**\n\n<!-- -->**Planning monitor and test checks.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test helper functions.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning reset test cases.**\n\n<!-- -->**Planning reset test sequence.**\n\n<!-- -->**Planning reset test details.**\n\n<!-- -->**Planning reset test implementation.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Planning test checks.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Refining timing assumptions.**\n\n<!-- -->**Planning test restructuring.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Reviewing test design.**\n\n<!-- -->**Planning test phases.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Reviewing reset test edge cases.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Reviewing edge cases.**\n\n<!-- -->**Evaluating reset edge cases.**\n\n<!-- -->**Planning reset test adjustments.**\n\n<!-- -->**Planning test timing.**\n\n<!-- -->**Planning test reset strategy.**\n\n<!-- -->**Planning response monitoring.**\n\n<!-- -->**Designing test monitor logic.**\n\n<!-- -->**Planning reset test coverage.**\n\n<!-- -->**Planning reset test sequence.**\n\n<!-- -->**Planning reset test phases.**\n\n<!-- -->**Planning reset test coverage.**\n\n<!-- -->**Planning reset test sequence.**\n\n<!-- -->**Reviewing reset test coverage.**\n\n<!-- -->**Planning reset timing fix.**\n\n<!-- -->**Reviewing reset test behavior.**\n\n<!-- -->**Planning reset test changes.**\n\n<!-- -->**Planning reset test timing.**\n\n<!-- -->**Reviewing reset timing logic.**\n\n<!-- -->**Planning reset test coverage.**\n\n<!-- -->**Reviewing reset test design.**\n\n<!-- -->**Planning test simulation.**\n\n<!-- -->**Checking reset test behavior.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Checking design constraints.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Planning protocol checks.**\n\n<!-- -->**Writing protocol monitors.**\n\n<!-- -->**Reviewing protocol monitor logic.**\n\n<!-- -->**Reviewing testbench checks.**\n\n<!-- -->**Drafting testbench checks.**\n\n<!-- -->**Planning reset test tasks.**\n\n<!-- -->**Writing reset test tasks.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Writing reset test tasks.**\n\n<!-- -->**Planning reset and read tests.**\n\n<!-- -->**Planning boundary test cases.**\n\n<!-- -->**Planning write boundary tests.**\n\n<!-- -->**Planning write boundary implementation.**\n\n<!-- -->**Planning test helper tasks.**\n\n<!-- -->**Planning test helper implementation.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test sequence.**\n\n<!-- -->Drafted a SystemVerilog testbench design with directed boundary and reset checks, but implementation is not yet done.",
+ "cost_usd": 0.44119075
+}

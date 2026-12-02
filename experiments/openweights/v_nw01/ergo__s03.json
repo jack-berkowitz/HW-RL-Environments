@@ -1,0 +1,61 @@
+{
+ "task": "v_nw01_arp_engine",
+ "task_short": "v_nw01",
+ "kind": "verification",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 3,
+ "expected_module": "arp_engine_tb",
+ "prompt_sha256": "cb4a03f1ffed0d9c842e0ac52fb9edb9a46ab29a3a91d2fc1e74d48df2bc45bf",
+ "task_text_hash": "63dbe82fceded681",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T04:39:40Z",
+ "finished_utc": "2026-12-02T04:45:38Z",
+ "status": "truncated",
+ "finish_reason": "length",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796186380-wmHQPiZ1tyRnhPaSW983",
+ "usage": {
+  "prompt_tokens": 6895,
+  "completion_tokens": 131072,
+  "total_tokens": 137967,
+  "cost": 0.432769403,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 6891,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.432769403,
+   "upstream_inference_prompt_cost": 0.000231803,
+   "upstream_inference_completions_cost": 0.4325376
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 131072,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "",
+ "reasoning": "**Planning the testbench.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test checks.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Planning timing and reset checks.**\n\n<!-- -->**Planning response monitoring.**\n\n<!-- -->**Planning test timing.**\n\n<!-- -->**Planning reply resolution tests.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test harness details.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Planning frame-check tasks.**\n\n<!-- -->**Planning test helper tasks.**\n\n<!-- -->**Planning timing test logic.**\n\n<!-- -->**Planning cache test cases.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test verification.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Designing test tasks.**\n\n<!-- -->**Planning test task checks.**\n\n<!-- -->**Planning test helper tasks.**\n\n<!-- -->**Planning reply matching tests.**\n\n<!-- -->**Planning reset test cases.**\n\n<!-- -->**Planning reset and retry tests.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test timing.**\n\n<!-- -->**Checking test timing details.**\n\n<!-- -->**Assessing test assumptions.**\n\n<!-- -->**Planning test adjustments.**\n\n<!-- -->**Planning cache test design.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test task details.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Drafting testbench tasks.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test assertions.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Reviewing test timing assumptions.**\n\n<!-- -->**Planning additional test checks.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Planning test checks.**\n\n<!-- -->**Reviewing test constraints.**\n\n<!-- -->**Planning the test sequence.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Planning test implementation.**\n\n<!-- -->**Reviewing test design details.**\n\n<!-- -->**Checking test edge cases.**\n\n<!-- -->**Planning the monitor fix.**\n\n<!-- -->**Analyzing reset race conditions.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Planning the reset fix.**\n\n<!-- -->**Planning the monitor fix.**\n\n<!-- -->**Reviewing reset race conditions.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Planning test adjustments.**\n\n<!-- -->**Choosing test IP addresses.**\n\n<!-- -->**Planning cache test cases.**\n\n<!-- -->**Adjusting cache test choices.**\n\n<!-- -->**Planning cache test design.**\n\n<!-- -->**Reviewing test timing.**\n\n<!-- -->**Planning test timing.**\n\n<!-- -->**Planning timing and test waits.**\n\n<!-- -->**Planning test timing and waits.**\n\n<!-- -->**Planning test modifications.**\n\n<!-- -->**Drafting test tasks.**\n\n<!-- -->**Planning test task ordering.**\n\n<!-- -->**Drafting test tasks.**\n\n<!-- -->**Reviewing test design details.**\n\n<!-- -->**Planning test assertions.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Planning the test sequence.**\n\n<!-- -->**Reviewing test interpretations.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Reviewing test interpretations.**\n\n<!-- -->**Planning the test sequence.**\n\n<!-- -->**Reviewing test interpretations.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Checking cache test assumptions.**\n\n<!-- -->**Checking cache test edge cases.**\n\n<!-- -->**Refining cache test design.**\n\n<!-- -->**Refining cache test cases.**\n\n<!-- -->**Planning cache test design.**\n\n<!-- -->**Checking IP collision risks.**\n\n<!-- -->**Designing cache test cases.**\n\n<!-- -->**Planning test adjustments.**\n\n<!-- -->**Planning test structure.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test structure.**\n\n<!-- -->**Planning the test cases.**\n\n<!-- -->**Drafting the testbench.**\n\n<!-- -->**Planning the test cases.**\n\n<!-- -->**Checking test design.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Checking hidden mutants.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Planning final implementation.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Planning test adjustments.**\n\n<!-- -->**Planning test cases.**\n\n<!-- -->**Reviewing hidden mutants.**\n\n<!-- -->**Planning the test cases.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Planning the test implementation.**\n\n<!-- -->**Drafting the test tasks.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Planning test cases.**\n\n<!-- -->**Reviewing test requirements.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Planning test timing changes.**\n\n<!-- -->**Reviewing timing assumptions.**\n\n<!-- -->**Planning test timing changes.**\n\n<!-- -->**Planning reset test coverage.**\n\n<!-- -->**Planning a mid-frame reset test.**\n\n<!-- -->**Reviewing reset test design.**\n\n<!-- -->**Reviewing reset test edge cases.**\n\n<!-- -->**Planning final test implementation.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test cases and implementation.**\n\n<!-- -->**Reviewing test design.**\n\n<!-- -->**Planning final test checks.**\n\n<!-- -->**Planning cache test design.**\n\n<!-- -->**Planning cache probe test.**\n\n<!-- -->**Planning cache probe implementation.**\n\n<!-- -->**Planning cache probe tests.**\n\n<!-- -->**Planning cache probe implementation.**\n\n<!-- -->**Planning cache probe tests.**\n\n<!-- -->**Checking cache capacity edge cases.**\n\n<!-- -->**Planning test timing.**\n\n<!-- -->**Planning final test checks.**\n\n<!-- -->Drafted a comprehensive Verilator testbench design, but implementation and testing remain unverified.",
+ "cost_usd": 0.432769403
+}

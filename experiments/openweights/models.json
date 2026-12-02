@@ -1,5 +1,5 @@
 {
-  "_note": "Edit here, not in code. Every value below is copied into each response's sidecar JSON. v2 after the pilot (2026-11-15): 30 of 63 pilot answers were cut off at the 64k max_tokens cap with the whole budget spent reasoning, and requests were served at fp4/mxfp4/nvfp4/fp8/bf16 by whichever provider answered. Now: one explicit reasoning budget for every model (effort levels mean different budgets per vendor), room left for the answer, and precision pinned to fp8 or better. v2.1 after a 6-request smoke test: SiliconFlow advertised 262144 output tokens for GLM and stopped at 32768, so ignored for every model; GLM pinned to providers listed at ~944k, avoiding five fp8 providers capped at 131072 (3k of answer room after a 128k reasoning budget).",
+  "_note": "Edit here, not in code. Every value below is copied into each response's sidecar JSON. v2 after the pilot (2026-11-15): 30 of 63 pilot answers were cut off at the 64k max_tokens cap with the whole budget spent reasoning, and requests were served at fp4/mxfp4/nvfp4/fp8/bf16 by whichever provider answered. Now: one explicit reasoning budget for every model (effort levels mean different budgets per vendor), room left for the answer, and precision pinned to fp8 or better. v2.1 after a 6-request smoke test: SiliconFlow advertised 262144 output tokens for GLM and stopped at 32768, so ignored for every model; GLM pinned to providers listed at ~944k, avoiding five fp8 providers capped at 131072 (3k of answer room after a 128k reasoning budget). v2.2 (2026-12-01): added Amazon Ergo. Its only providers are Morph (fp4) and Amazon Bedrock (quantization not stated; rejects temperature/top_p), all capped at 131072 output tokens. Pinned to Bedrock with temperature/top_p not sent (Bedrock defaults), no quantizations filter (Bedrock's is unlisted), and a 96k reasoning budget inside the 131072 cap so the answer keeps ~35k tokens, about the room the others had. Not like-for-like on sampling or reasoning budget.",
   "defaults": {
     "temperature": 0.6,
     "top_p": 0.95,
@@ -41,6 +41,24 @@
             "GMICloud",
             "Sail Research",
             "Morph"
+          ]
+        }
+      }
+    },
+    "ergo": {
+      "slug": "amazon/ergo-1.0",
+      "label": "Amazon Ergo",
+      "params": {
+        "temperature": null,
+        "top_p": null,
+        "max_tokens": 131072,
+        "reasoning": {
+          "max_tokens": 96000
+        },
+        "provider": {
+          "require_parameters": true,
+          "only": [
+            "Amazon Bedrock"
           ]
         }
       }

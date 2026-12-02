@@ -34,7 +34,7 @@ Reference = newest completed `reference*` PPA record for the task at the same cl
 | Kimi K3.1 Pro | d_nw01 | s03 | 8 | +0.098 | 154,426 | 30.8 mW | +1.148 | 147,144 | 54.7 mW |
 | Kimi K3.1 Pro | d_nw03 | s01 | 4.25 | -0.702 (missed) | timing missed | timing missed | +0.337 | 26,340 | 10.2 mW |
 
-## Not built (2 of 25)
+## Not built (2 of 25, first three models)
 
 - **d_dsp03 / DeepSeek V4.1 Flash s01 (70.5 ns):** never finished synthesis. About 4.5 h in Yosys passes before ABC,
   then 4 h 53 min in ABC at 100% CPU (Yosys 9 GB RSS). Stopped by hand after 9.5 h. Other d_dsp03 builds
@@ -56,3 +56,47 @@ unbuilt here and can be built on the Mac. No record.
 - `_logs/ppa_20261117_002041.log`: builds 1–16 of `ppa_plan.sh` (build 16 interrupted).
 - `_logs/ppa_20261117_155832.log`: the remaining 9 Kimi builds (plan lines 17–25), run after the interruption.
 - `_logs/ppa_20261117_202946_retry_d_ai01.log`: the d_ai01 retry (OOM-killed).
+
+## Amazon Ergo (added 2026-12-02)
+
+Sampled on Amazon Bedrock only (precision unlisted; Bedrock rejects temperature/top_p, so its defaults were used),
+131,072-token output cap. Bedrock ignored the 96k reasoning budget: 42 of 63 answers spent the whole cap and were
+cut off, counted as failed samples. Tested before finishing the run, on d_ca01/d_ca03 (all samples cut off):
+reasoning effort low/medium on Bedrock, a 200k max_tokens on Bedrock (silently capped at 131,072), and Morph (fp4)
+with the same 96k budget and sampling as the other models. 6 of 7 test requests were still cut off; the one that
+finished (Bedrock, effort low, d_ca03) looked like chance. Test requests are not part of the sweep.
+
+PPA builds: one per task where Ergo has a passing design (5 tasks), lowest-numbered passing sample, same pins,
+same flow (`LEC_CHECK=0`). All 5 records checked with `scripts/check_ppa_record.py` right after their build:
+5/5 ok. Log: `_logs/ppa_20261202_000324_ergo.log` (build 1 was stopped by hand once and restarted; the restart is marked in the log).
+
+| task (pin) | model | sample | WNS (ns) | area (µm²) | power |
+|---|---|---|---|---|---|
+| d_ai04 (33.75 ns) | Amazon Ergo | s01 | +6.228 | 141,272 | 163 mW |
+|  | Kimi K3.1 Pro | s01 | +4.362 | 162,343 | 215 mW |
+|  | DeepSeek V4.1 Flash | s02 | +2.296 | 182,219 | 292 mW |
+|  | GLM 5.3 | s01 | +3.909 | 142,304 | 468 mW |
+|  | reference | — | +1.912 | 179,943 | 230 mW |
+| d_ca04 (4.25 ns) | Amazon Ergo | s01 | +0.461 | 14,679 | 7.66 mW |
+|  | Kimi K3.1 Pro | s01 | +0.498 | 14,524 | 7.78 mW |
+|  | DeepSeek V4.1 Flash | s02 | +1.625 | 16,089 | 9.35 mW |
+|  | GLM 5.3 | s02 | +0.481 | 14,434 | 7.76 mW |
+|  | reference | — | +0.606 | 19,837 | 13.4 mW |
+| d_dsp02 (19.25 ns) | Amazon Ergo | s02 | +3.094 | 89,537 | 16.7 mW |
+|  | Kimi K3.1 Pro | s01 | -7.748 | timing missed | timing missed |
+|  | DeepSeek V4.1 Flash | s01 | -14.960 | timing missed | timing missed |
+|  | GLM 5.3 | — | no passing answer | — | — |
+|  | reference | — | +2.710 | 60,031 | 74.7 mW |
+| d_dsp03 (70.5 ns) | Amazon Ergo | s03 | -2.471 | timing missed | timing missed |
+|  | Kimi K3.1 Pro | s01 | -46.017 | timing missed | timing missed |
+|  | DeepSeek V4.1 Flash | s01 | not built | — | — |
+|  | GLM 5.3 | — | no passing answer | — | — |
+|  | reference | — | +1.995 | 177,557 | 91.1 mW |
+| d_nw03 (4.25 ns) | Amazon Ergo | s03 | -0.952 | timing missed | timing missed |
+|  | Kimi K3.1 Pro | s01 | -0.702 | timing missed | timing missed |
+|  | DeepSeek V4.1 Flash | s01 | -0.457 | timing missed | timing missed |
+|  | GLM 5.3 | s02 | -1.260 | timing missed | timing missed |
+|  | reference | — | +0.337 | 26,340 | 10.2 mW |
+
+d_dsp02: Ergo's recorded power (16.7 mW) is ~4.5x below the reference at ~1.5x its area. The record passes the
+parser check, but the cause has not been investigated.

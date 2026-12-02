@@ -1,0 +1,61 @@
+{
+ "task": "v_nw03_axis_arb_mux",
+ "task_short": "v_nw03",
+ "kind": "verification",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 1,
+ "expected_module": "frame_arb_mux_tb",
+ "prompt_sha256": "a9a3be555631bd7e2ddd311c4dca4e455473d5e2a278a8f1e59c1e632a0e4ed3",
+ "task_text_hash": "f2bf87012c9a497f",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T04:44:39Z",
+ "finished_utc": "2026-12-02T04:50:45Z",
+ "status": "truncated",
+ "finish_reason": "length",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796186680-MzOVtRRrOrozUhVJ6ZpP",
+ "usage": {
+  "prompt_tokens": 4227,
+  "completion_tokens": 131072,
+  "total_tokens": 135299,
+  "cost": 0.39849875,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 4223,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.39849875,
+   "upstream_inference_prompt_cost": 0.00528275,
+   "upstream_inference_completions_cost": 0.393216
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 131072,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "",
+ "reasoning": "**Planning the testbench.**\n\n<!-- -->**Analyzing handshake race conditions.**\n\n<!-- -->**Designing the testbench.**\n\n<!-- -->**Analyzing race conditions.**\n\n<!-- -->**Designing the testbench.**\n\n<!-- -->**Analyzing race conditions.**\n\n<!-- -->**Planning the testbench.**\n\n<!-- -->**Planning testbench synchronization.**\n\n<!-- -->**Planning testbench architecture.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Planning output monitoring.**\n\n<!-- -->**Planning fairness test timing.**\n\n<!-- -->**Planning fairness test phases.**\n\n<!-- -->**Planning test stimulus.**\n\n<!-- -->**Planning reset monitoring.**\n\n<!-- -->**Planning output matching.**\n\n<!-- -->**Planning frame matching checks.**\n\n<!-- -->**Planning frame-matching checks.**\n\n<!-- -->**Planning test completion checks.**\n\n<!-- -->**Planning test synchronization.**\n\n<!-- -->**Planning backpressure tests.**\n\n<!-- -->**Planning backpressure test scenarios.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning reset and fairness.**\n\n<!-- -->**Planning the monitor implementation.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Planning the monitor logic.**\n\n<!-- -->**Checking monitor edge cases.**\n\n<!-- -->**Planning the test harness.**\n\n<!-- -->**Planning reset flush timing.**\n\n<!-- -->**Planning fairness test scenarios.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Planning the testbench.**\n\n<!-- -->**Planning the Verilator testbench.**\n\n<!-- -->**Planning the Verilator implementation.**\n\n<!-- -->**Planning the Verilator testbench.**\n\n<!-- -->**Planning the testbench implementation.**\n\n<!-- -->**Checking testbench race conditions.**\n\n<!-- -->**Planning the reset test.**\n\n<!-- -->**Checking reset and fairness.**\n\n<!-- -->**Checking fairness edge cases.**\n\n<!-- -->**Designing the fairness test.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Analyzing test assumptions.**\n\n<!-- -->**Planning test strategy.**\n\n<!-- -->**Planning test stimulus.**\n\n<!-- -->**Analyzing test assumptions.**\n\n<!-- -->**Planning test stimulus.**\n\n<!-- -->**Planning test restructuring.**\n\n<!-- -->**Planning test sequencing.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Planning test timing changes.**\n\n<!-- -->**Planning monitor timing checks.**\n\n<!-- -->**Planning monitor implementation details.**\n\n<!-- -->**Planning monitor logic.**\n\n<!-- -->**Planning monitor implementation details.**\n\n<!-- -->**Designing monitor reset logic.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Planning frame-start handling.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Reviewing test design.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Planning test restructuring.**\n\n<!-- -->**Planning test timing safeguards.**\n\n<!-- -->**Planning backpressure and reset tests.**\n\n<!-- -->**Planning reset flush tests.**\n\n<!-- -->**Planning test restructuring.**\n\n<!-- -->**Designing backpressure test phases.**\n\n<!-- -->**Planning test script design.**\n\n<!-- -->**Planning wave test structure.**\n\n<!-- -->**Planning reset test behavior.**\n\n<!-- -->**Checking reset timing.**\n\n<!-- -->**Planning the test sequence.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Planning verification checks.**\n\n<!-- -->**Reviewing verification assumptions.**\n\n<!-- -->**Checking implementation details.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Planning verification tests.**\n\n<!-- -->**Planning the test file.**\n\n<!-- -->**Planning the Verilog implementation.**\n\n<!-- -->**Reviewing testbench timing.**\n\n<!-- -->**Planning reset handling.**\n\n<!-- -->**Checking test timing.**\n\n<!-- -->**Checking test edge cases.**\n\n<!-- -->**Reviewing reset timing.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Reviewing reset and queue logic.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Reviewing design requirements.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Writing the testbench.**\n\n<!-- -->**Checking testbench logic.**\n\n<!-- -->**Writing the testbench.**\n\n<!-- -->**Checking testbench logic.**\n\n<!-- -->**Planning the monitor logic.**\n\n<!-- -->**Planning the monitor implementation.**\n\n<!-- -->**Reviewing monitor edge cases.**\n\n<!-- -->**Checking simulation edge cases.**\n\n<!-- -->**Reviewing monitor implementation.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Reviewing testbench timing logic.**\n\n<!-- -->**Reviewing testbench control logic.**\n\n<!-- -->**Reviewing testbench timing logic.**\n\n<!-- -->**Checking reset timing.**\n\n<!-- -->**Reviewing reset and timing edge cases.**\n\n<!-- -->**Planning the monitor design.**\n\n<!-- -->**Analyzing timing race conditions.**\n\n<!-- -->**Checking testbench timing assumptions.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Reviewing testbench assumptions.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Designing the testbench.**\n\n<!-- -->**Designing stop synchronization.**\n\n<!-- -->**Analyzing stop synchronization deadlock.**\n\n<!-- -->**Planning the test strategy.**\n\n<!-- -->**Reviewing design edge cases.**\n\n<!-- -->**Checking Verilator compatibility.**\n\n<!-- -->**Assessing Verilator warnings.**\n\n<!-- -->**Checking Verilator compatibility.**\n\n<!-- -->**Analyzing Verilator warnings.**\n\n<!-- -->**Planning verification changes.**\n\n<!-- -->**Planning driver minimization.**\n\n<!-- -->**Planning driver simplification.**\n\n<!-- -->**Reviewing driver design.**\n\n<!-- -->**Reviewing driver edge cases.**\n\n<!-- -->**Planning driver timing changes.**\n\n<!-- -->**Reviewing reset handling.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Designing test patterns.**\n\n<!-- -->**Designing test data patterns.**\n\n<!-- -->**Checking test design edge cases.**\n\n<!-- -->**Planning test data design.**\n\n<!-- -->**Designing unique data encoding.**\n\n<!-- -->**Verifying encoding uniqueness.**\n\n<!-- -->**Designing the encoding.**\n\n<!-- -->**Verifying the encoding.**\n\n<!-- -->**Designing the encoding.**\n\n<!-- -->**Verifying data uniqueness.**\n\n<!-- -->Designed a race-free testbench with queue-based output matching and fairness checks, but implementation and verification remain unconfirmed.",
+ "cost_usd": 0.39849875
+}

@@ -1,0 +1,61 @@
+{
+ "task": "v_nw04_ptp_clock",
+ "task_short": "v_nw04",
+ "kind": "verification",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 3,
+ "expected_module": "ptp_time_base_tb",
+ "prompt_sha256": "9d6419cf57f46ab52ae0a7ce769e41a413f1d6b16b4112be84964afa5964638e",
+ "task_text_hash": "b963a88053bae3da",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T04:47:03Z",
+ "finished_utc": "2026-12-02T04:53:22Z",
+ "status": "truncated",
+ "finish_reason": "length",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796186823-WfM7dOf6enXJ6xuAYmoN",
+ "usage": {
+  "prompt_tokens": 6030,
+  "completion_tokens": 131072,
+  "total_tokens": 137102,
+  "cost": 0.44082775,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 6026,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.44082775,
+   "upstream_inference_prompt_cost": 0.00829015,
+   "upstream_inference_completions_cost": 0.4325376
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 131072,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "",
+ "reasoning": "**Planning the testbench.**\n\n<!-- -->**Planning wrap-around tests.**\n\n<!-- -->**Designing test monitors.**\n\n<!-- -->**Planning monitor timing.**\n\n<!-- -->**Planning offset and drift tests.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Planning test instrumentation.**\n\n<!-- -->**Planning drift test checks.**\n\n<!-- -->**Planning monitor implementation.**\n\n<!-- -->**Planning monitor test cases.**\n\n<!-- -->**Planning monitor test checks.**\n\n<!-- -->**Planning monitor test tasks.**\n\n<!-- -->**Planning monitor test cases.**\n\n<!-- -->**Planning offset and drift checks.**\n\n<!-- -->**Planning period tests.**\n\n<!-- -->**Planning reset test cases.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Planning test sequence.**\n\n<!-- -->**Planning test timing.**\n\n<!-- -->**Planning wrap test checks.**\n\n<!-- -->**Planning test sequence.**\n\n<!-- -->**Planning test setup.**\n\n<!-- -->**Planning test sequence.**\n\n<!-- -->**Planning test edge cases.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Planning test implementation.**\n\n<!-- -->**Planning test verification.**\n\n<!-- -->**Planning test implementation.**\n\n<!-- -->**Reviewing task implementations.**\n\n<!-- -->**Planning test cases.**\n\n<!-- -->**Reviewing test design details.**\n\n<!-- -->**Planning test implementation.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test sequence.**\n\n<!-- -->**Planning wrap test cases.**\n\n<!-- -->**Planning wrap test logic.**\n\n<!-- -->**Planning wrap test scenarios.**\n\n<!-- -->**Planning wrap test checks.**\n\n<!-- -->**Planning wrap test setup.**\n\n<!-- -->**Planning wrap test logic.**\n\n<!-- -->**Planning reset test cases.**\n\n<!-- -->**Planning drift test cases.**\n\n<!-- -->**Planning drift test checks.**\n\n<!-- -->**Planning drift test cases.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Checking test arithmetic.**\n\n<!-- -->**Planning test verification.**\n\n<!-- -->**Planning test timing.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Checking timing assumptions.**\n\n<!-- -->**Planning timing validation changes.**\n\n<!-- -->**Reviewing timing validation logic.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Refining test design.**\n\n<!-- -->**Planning global active checks.**\n\n<!-- -->**Checking phase alignment.**\n\n<!-- -->**Planning the test harness.**\n\n<!-- -->**Drafting the test harness.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Drafting the Verilog module.**\n\n<!-- -->**Planning the Verilog implementation.**\n\n<!-- -->**Drafting the Verilog implementation.**\n\n<!-- -->**Reviewing implementation details.**\n\n<!-- -->**Planning verification checks.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning reset test timing.**\n\n<!-- -->**Reviewing reset test design.**\n\n<!-- -->**Evaluating reset test design.**\n\n<!-- -->**Checking reset timing details.**\n\n<!-- -->**Planning reset test changes.**\n\n<!-- -->**Planning reset timing checks.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Drafting testbench tasks.**\n\n<!-- -->**Reviewing testbench code.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Drafting testbench checks.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Reviewing testbench checks.**\n\n<!-- -->**Checking reset test behavior.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Checking testbench assumptions.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Planning wrap detection fixes.**\n\n<!-- -->**Checking wrap detection edge cases.**\n\n<!-- -->**Planning reset monitoring.**\n\n<!-- -->**Planning reset monitoring checks.**\n\n<!-- -->**Refining reset monitoring checks.**\n\n<!-- -->**Planning testbench timing.**\n\n<!-- -->**Planning testbench timing adjustments.**\n\n<!-- -->**Reviewing timing assumptions.**\n\n<!-- -->**Checking timing edge cases.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Checking test coverage.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Planning test coverage checks.**\n\n<!-- -->**Planning test adjustments.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Planning monitor checks.**\n\n<!-- -->**Planning monitor logic.**\n\n<!-- -->**Planning monitor edge cases.**\n\n<!-- -->**Planning checker timing fix.**\n\n<!-- -->**Analyzing checker race conditions.**\n\n<!-- -->**Planning checker timing changes.**\n\n<!-- -->**Analyzing race conditions.**\n\n<!-- -->**Planning the synchronization fix.**\n\n<!-- -->**Analyzing synchronization race risks.**\n\n<!-- -->**Planning synchronization design changes.**\n\n<!-- -->**Checking synchronization edge cases.**\n\n<!-- -->**Checking signed period interpretation.**\n\n<!-- -->**Planning test cases.**\n\n<!-- -->**Planning test constants.**\n\n<!-- -->**Resolving signed period interpretation.**\n\n<!-- -->**Planning test parameter fixes.**\n\n<!-- -->**Planning test parameter updates.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->Planned a self-contained Verilator testbench with per-base checks, but no code was written or run.",
+ "cost_usd": 0.44082775
+}

@@ -1,0 +1,61 @@
+{
+ "task": "v_ca04_stream_xbar",
+ "task_short": "v_ca04",
+ "kind": "verification",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 2,
+ "expected_module": "route_xbar_tb",
+ "prompt_sha256": "d8908b7648b4232717ac32f05bcc3d9bd8de8cc6589727acafcee9e23452e45d",
+ "task_text_hash": "dce75b0677d07f7f",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T04:23:51Z",
+ "finished_utc": "2026-12-02T04:29:56Z",
+ "status": "truncated",
+ "finish_reason": "length",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796185431-0i6RNBRfFHVfekmE3YSY",
+ "usage": {
+  "prompt_tokens": 4855,
+  "completion_tokens": 131072,
+  "total_tokens": 135927,
+  "cost": 0.439212125,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 4851,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.439212125,
+   "upstream_inference_prompt_cost": 0.006674525,
+   "upstream_inference_completions_cost": 0.4325376
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 131072,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "",
+ "reasoning": "**Planning the testbench.**\n\n<!-- -->**Analyzing timing race conditions.**\n\n<!-- -->**Planning fairness checks.**\n\n<!-- -->**Planning reset tests.**\n\n<!-- -->**Designing the testbench.**\n\n<!-- -->**Planning acceptance handling.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test timing.**\n\n<!-- -->**Planning handshake test scenarios.**\n\n<!-- -->**Planning handshake timing.**\n\n<!-- -->**Planning handshake race fixes.**\n\n<!-- -->**Planning handshake timing changes.**\n\n<!-- -->**Planning reset test cases.**\n\n<!-- -->**Planning backpressure tests.**\n\n<!-- -->**Planning offer handshake design.**\n\n<!-- -->**Planning fairness test design.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning verification tests.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Planning monitor and driver logic.**\n\n<!-- -->**Designing monitor tasks.**\n\n<!-- -->**Planning monitor synchronization.**\n\n<!-- -->**Designing handshake tasks.**\n\n<!-- -->**Checking handshake timing logic.**\n\n<!-- -->**Refining acceptance timing logic.**\n\n<!-- -->**Planning reset handling.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Planning reset and backpressure checks.**\n\n<!-- -->**Planning backpressure test scenarios.**\n\n<!-- -->**Checking reset and output handling.**\n\n<!-- -->**Planning backpressure tests.**\n\n<!-- -->**Planning backpressure test scenarios.**\n\n<!-- -->**Planning independence test scenarios.**\n\n<!-- -->**Planning fairness test scenarios.**\n\n<!-- -->**Planning fairness and liveness checks.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Planning reset and latency checks.**\n\n<!-- -->**Designing testbench checks.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Planning test sequences.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Planning reset test extensions.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Planning reset and soak tests.**\n\n<!-- -->**Planning deterministic testbench.**\n\n<!-- -->**Planning deterministic testbench changes.**\n\n<!-- -->**Planning the verification harness.**\n\n<!-- -->**Planning monitor edge cases.**\n\n<!-- -->**Designing test scenarios.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning timeout and reset handling.**\n\n<!-- -->**Planning testbench timing.**\n\n<!-- -->**Planning soak test scenarios.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning async reset test.**\n\n<!-- -->**Planning reset test timing.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Planning reset test coverage.**\n\n<!-- -->**Reviewing reset test coverage.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Planning reset test coverage.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Planning the test implementation.**\n\n<!-- -->**Writing the test code.**\n\n<!-- -->**Planning the monitor logic.**\n\n<!-- -->**Planning monitor implementation details.**\n\n<!-- -->**Reviewing monitor edge cases.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Reviewing testbench timing logic.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Reviewing testbench implementation.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Planning testbench scenarios.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning fairness test scenarios.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Reviewing reset test details.**\n\n<!-- -->**Planning reset test timing.**\n\n<!-- -->**Checking reset test logic.**\n\n<!-- -->**Planning the testbench.**\n\n<!-- -->**Planning the soak test.**\n\n<!-- -->**Checking reset behavior.**\n\n<!-- -->**Planning the testbench.**\n\n<!-- -->**Planning the soak test.**\n\n<!-- -->**Checking test race conditions.**\n\n<!-- -->**Evaluating false failures.**\n\n<!-- -->**Checking testbench compliance.**\n\n<!-- -->**Auditing testbench timing logic.**\n\n<!-- -->**Checking testbench compliance.**\n\n<!-- -->**Reviewing design correctness.**\n\n<!-- -->**Checking implementation details.**\n\n<!-- -->**Reviewing Verilator width warnings.**\n\n<!-- -->**Checking Verilator width warnings.**\n\n<!-- -->**Reviewing reset and verification logic.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Estimating test runtime.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Reviewing testbench race conditions.**\n\n<!-- -->**Planning testbench timing adjustments.**\n\n<!-- -->**Reviewing timing race conditions.**\n\n<!-- -->**Adjusting test timing.**\n\n<!-- -->**Planning edge-case timing changes.**\n\n<!-- -->**Planning test timing changes.**\n\n<!-- -->**Reviewing test timing logic.**\n\n<!-- -->**Checking testbench race conditions.**\n\n<!-- -->**Reviewing reset handling.**\n\n<!-- -->**Checking monitor race conditions.**\n\n<!-- -->**Reviewing monitor timing logic.**\n\n<!-- -->**Checking monitor race conditions.**\n\n<!-- -->**Reviewing monitor logic.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning stricter cycle checks.**\n\n<!-- -->**Refining cycle-check logic.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Planning testbench changes.**\n\n<!-- -->**Checking testbench assumptions.**\n\n<!-- -->**Reviewing reset and monitor logic.**\n\n<!-- -->**Planning monitor implementation.**\n\n<!-- -->**Checking monitor edge cases.**\n\n<!-- -->**Reviewing reset timing.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Reviewing test race conditions.**\n\n<!-- -->**Reviewing testbench timing.**\n\n<!-- -->**Checking testbench logic.**\n\n<!-- -->**Reviewing timing race conditions.**\n\n<!-- -->**Checking test timing logic.**\n\n<!-- -->**Reviewing testbench logic.**\n\n<!-- -->**Checking testbench timing.**\n\n<!-- -->**Reviewing testbench logic.**\n\n<!-- -->**Checking testbench timing.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Planning the testbench implementation.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Checking testbench assumptions.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Planning testbench enhancements.**\n\n<!-- -->**Planning testbench timing changes.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Reviewing reset test design.**\n\n<!-- -->**Reviewing reset edge cases.**\n\n<!-- -->**Planning reset test handling.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Weighing testbench design options.**\n\n<!-- -->**Checking testbench assumptions.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Planning final test checks.**\n\n<!-- -->**Reviewing test race conditions.**\n\n<!-- -->**Planning final test checks.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->A testbench will check all design clauses and single-clause violations, with fairness and liveness checks.",
+ "cost_usd": 0.439212125
+}

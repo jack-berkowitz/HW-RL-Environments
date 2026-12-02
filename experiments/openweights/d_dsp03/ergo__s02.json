@@ -1,0 +1,61 @@
+{
+ "task": "d_dsp03_multifmt_fma",
+ "task_short": "d_dsp03",
+ "kind": "design",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 2,
+ "expected_module": "fp_multifmt_fma",
+ "prompt_sha256": "dc1b29450a317c864c4a213b42b57aaf5a910866d096652c8eeecbb1ef03b5cd",
+ "task_text_hash": "ec21554692b610a5",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T04:28:36Z",
+ "finished_utc": "2026-12-02T04:34:38Z",
+ "status": "truncated",
+ "finish_reason": "length",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796185716-GkbLwBZYbAYQTI0LzlSd",
+ "usage": {
+  "prompt_tokens": 9044,
+  "completion_tokens": 131072,
+  "total_tokens": 140116,
+  "cost": 0.444972,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 9040,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.444972,
+   "upstream_inference_prompt_cost": 0.0124344,
+   "upstream_inference_completions_cost": 0.4325376
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 131072,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "",
+ "reasoning": "**Planning the implementation.**\n\n<!-- -->**Deriving the algorithm.**\n\n<!-- -->**Deriving rounding cases.**\n\n<!-- -->**Planning overflow and lane logic.**\n\n<!-- -->**Designing fused multiply-add logic.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Verifying rounding calculations.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Checking overflow and rounding.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Planning arithmetic tests.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Verifying rounding and edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Verifying rounding logic.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Verifying rounding edge cases.**\n\n<!-- -->**Reviewing rounding implementation.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Drafting the implementation.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning rounding logic.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Reviewing rounding and overflow logic.**\n\n<!-- -->**Checking rounding and overflow logic.**\n\n<!-- -->**Planning rounding and overflow fixes.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Reviewing rounding edge cases.**\n\n<!-- -->**Checking rounding and edge cases.**\n\n<!-- -->**Reviewing implementation details.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Checking overflow edge cases.**\n\n<!-- -->**Verifying overflow behavior.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Checking overflow and edge cases.**\n\n<!-- -->**Verifying rounding edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Verifying rounding edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing rounding edge cases.**\n\n<!-- -->**Checking rounding and overflow.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Reviewing rounding edge cases.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing implementation details.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing rounding and overflow.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Verifying rounding edge cases.**\n\n<!-- -->**Reviewing implementation edge cases.**\n\n<!-- -->**Reviewing Verilator lint concerns.**\n\n<!-- -->**Planning Verilator lint fixes.**\n\n<!-- -->**Checking Verilator lint warnings.**\n\n<!-- -->**Reviewing Verilator lint concerns.**\n\n<!-- -->**Checking Verilator lint concerns.**\n\n<!-- -->**Planning lint fixes.**\n\n<!-- -->**Planning test vectors.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing implementation details.**\n\n<!-- -->**Checking design constraints.**\n\n<!-- -->**Reviewing implementation risks.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing implementation details.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing implementation details.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing implementation edge cases.**\n\n<!-- -->**Checking width assumptions.**\n\n<!-- -->**Reviewing edge cases.**\n\n<!-- -->**Checking width assumptions.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->Drafted a bit-exact fixed-point FMA implementation with exact rounding and special cases.",
+ "cost_usd": 0.444972
+}

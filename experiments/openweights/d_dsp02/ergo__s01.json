@@ -1,0 +1,61 @@
+{
+ "task": "d_dsp02_fp32_fma_ii1",
+ "task_short": "d_dsp02",
+ "kind": "design",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 1,
+ "expected_module": "fp32_fma_ii1",
+ "prompt_sha256": "550604d468e90623e80a86d9cbadb24268ccf1dcf8ed8e29de5e63eefc773cbb",
+ "task_text_hash": "fd4d334195354cfa",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T03:16:48Z",
+ "finished_utc": "2026-12-02T03:23:13Z",
+ "status": "truncated",
+ "finish_reason": "length",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796181408-ttChK0kz1KrrH55SNXmO",
+ "usage": {
+  "prompt_tokens": 8365,
+  "completion_tokens": 131072,
+  "total_tokens": 139437,
+  "cost": 0.40367125,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 8361,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.40367125,
+   "upstream_inference_prompt_cost": 0.01045525,
+   "upstream_inference_completions_cost": 0.393216
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 131072,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "",
+ "reasoning": "**Planning the module design.**\n\n<!-- -->**Analyzing rounding edge cases.**\n\n<!-- -->**Checking alignment and rounding.**\n\n<!-- -->**Planning the alignment logic.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Analyzing rounding edge cases.**\n\n<!-- -->**Planning rounding implementation.**\n\n<!-- -->**Analyzing rounding edge cases.**\n\n<!-- -->**Planning rounding implementation.**\n\n<!-- -->**Analyzing rounding edge cases.**\n\n<!-- -->**Planning normalization logic.**\n\n<!-- -->**Planning rounding edge cases.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Planning special-case handling.**\n\n<!-- -->**Planning arithmetic edge cases.**\n\n<!-- -->**Verifying rounding edge cases.**\n\n<!-- -->**Planning arithmetic implementation.**\n\n<!-- -->**Checking arithmetic edge cases.**\n\n<!-- -->**Planning arithmetic implementation.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Verifying rounding edge cases.**\n\n<!-- -->**Planning rounding implementation.**\n\n<!-- -->**Designing rounding edge cases.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning the rounding logic.**\n\n<!-- -->**Planning the rounding implementation.**\n\n<!-- -->**Planning the pipeline logic.**\n\n<!-- -->**Designing rounding and overflow logic.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking implementation details.**\n\n<!-- -->**Reviewing pipeline details.**\n\n<!-- -->**Checking implementation details.**\n\n<!-- -->**Reviewing design constraints.**\n\n<!-- -->**Checking Verilator width warnings.**\n\n<!-- -->**Planning width-safe arithmetic.**\n\n<!-- -->**Checking width and rounding.**\n\n<!-- -->**Planning implementation details.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Planning rounding implementation.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking rounding logic.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking implementation details.**\n\n<!-- -->**Planning rounding logic.**\n\n<!-- -->**Planning rounding edge cases.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Verifying rounding implementation.**\n\n<!-- -->**Checking reset handling.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Verifying rounding edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Planning the rounding logic.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Verifying rounding edge cases.**\n\n<!-- -->**Planning width fixes.**\n\n<!-- -->**Checking width and reset edge cases.**\n\n<!-- -->**Planning width-safe assignments.**\n\n<!-- -->**Checking width and sign handling.**\n\n<!-- -->**Planning width-safe assignments.**\n\n<!-- -->**Checking width and edge cases.**\n\n<!-- -->**Verifying pipeline edge cases.**\n\n<!-- -->**Reviewing implementation details.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing edge cases.**\n\n<!-- -->**Preparing final code.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Preparing final implementation.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning final implementation.**\n\n<!-- -->**Preparing final implementation.**\n\n<!-- -->**Checking implementation details.**\n\n<!-- -->**Planning the Verilog implementation.**\n\n<!-- -->**Reviewing implementation details.**\n\n<!-- -->",
+ "cost_usd": 0.40367125
+}

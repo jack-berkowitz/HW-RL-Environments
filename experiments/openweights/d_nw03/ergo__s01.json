@@ -1,0 +1,61 @@
+{
+ "task": "d_nw03_axis_switch_oq",
+ "task_short": "d_nw03",
+ "kind": "design",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 1,
+ "expected_module": "axis_switch_oq",
+ "prompt_sha256": "c122b21223dec5619fe9bc700fe151fe284fa8480a3d88d8225fd6dedc5f0d4d",
+ "task_text_hash": "f621889159c58a9d",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T04:34:38Z",
+ "finished_utc": "2026-12-02T04:40:22Z",
+ "status": "truncated",
+ "finish_reason": "length",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796186078-f0UWeNOlSXEbL7GCUQUo",
+ "usage": {
+  "prompt_tokens": 6188,
+  "completion_tokens": 131072,
+  "total_tokens": 137260,
+  "cost": 0.40095,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 6184,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.40095,
+   "upstream_inference_prompt_cost": 0.007734,
+   "upstream_inference_completions_cost": 0.393216
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 131072,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "",
+ "reasoning": "**Planning the implementation.**\n\n<!-- -->**Designing the arbitration logic.**\n\n<!-- -->**Checking arbitration edge cases.**\n\n<!-- -->**Planning the arbitration implementation.**\n\n<!-- -->**Designing the arbitration logic.**\n\n<!-- -->**Checking arbitration edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking design assumptions.**\n\n<!-- -->**Checking implementation details.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking the design.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking simulation assumptions.**\n\n<!-- -->**Planning the simulation logic.**\n\n<!-- -->**Drafting the simulation code.**\n\n<!-- -->**Reviewing simulation logic.**\n\n<!-- -->**Planning lint fixes.**\n\n<!-- -->**Reviewing handshake logic.**\n\n<!-- -->**Checking handshake edge cases.**\n\n<!-- -->**Reviewing handshake logic.**\n\n<!-- -->**Checking handshake edge cases.**\n\n<!-- -->**Reviewing arbitration logic.**\n\n<!-- -->**Checking arbitration edge cases.**\n\n<!-- -->**Reviewing arbitration and timing.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking arbitration logic.**\n\n<!-- -->**Reviewing arbitration edge cases.**\n\n<!-- -->**Checking code compatibility.**\n\n<!-- -->**Reviewing control logic.**\n\n<!-- -->**Checking sequential logic.**\n\n<!-- -->**Reviewing reset edge cases.**\n\n<!-- -->**Checking reset and arbitration.**\n\n<!-- -->**Checking arbitration edge cases.**\n\n<!-- -->**Reviewing synthesis concerns.**\n\n<!-- -->**Checking synthesis constraints.**\n\n<!-- -->**Checking Verilator lint warnings.**\n\n<!-- -->**Checking Verilator implementation details.**\n\n<!-- -->**Reviewing Verilator constraints.**\n\n<!-- -->**Checking Verilator warnings.**\n\n<!-- -->**Checking width and edge cases.**\n\n<!-- -->**Reviewing reset handling.**\n\n<!-- -->**Weighing reset design options.**\n\n<!-- -->**Checking reset and throughput.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Verifying queue timing.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Reviewing design constraints.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking Verilator warnings.**\n\n<!-- -->**Planning the Verilator code.**\n\n<!-- -->**Checking Verilator warnings.**\n\n<!-- -->**Planning the Verilator fix.**\n\n<!-- -->**Reviewing edge cases.**\n\n<!-- -->**Verifying design assumptions.**\n\n<!-- -->**Planning reset handling.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Planning the logic split.**\n\n<!-- -->**Checking design assumptions.**\n\n<!-- -->**Reviewing implementation details.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing concurrency assumptions.**\n\n<!-- -->**Checking edge-case assumptions.**\n\n<!-- -->**Analyzing throughput gaps.**\n\n<!-- -->**Analyzing queue behavior.**\n\n<!-- -->**Analyzing worst-case throughput.**\n\n<!-- -->**Analyzing cut-through design.**\n\n<!-- -->**Analyzing frame-length tradeoffs.**\n\n<!-- -->**Designing cut-through arbitration.**\n\n<!-- -->**Checking arbitration edge cases.**\n\n<!-- -->**Reviewing cut-through architecture.**\n\n<!-- -->**Checking cut-through contract.**\n\n<!-- -->**Analyzing cut-through edge cases.**\n\n<!-- -->**Verifying cut-through logic.**\n\n<!-- -->**Reviewing edge cases.**\n\n<!-- -->**Planning the code update.**\n\n<!-- -->**Checking arbitration logic.**\n\n<!-- -->**Verifying control logic.**\n\n<!-- -->**Reviewing edge cases.**\n\n<!-- -->**Checking throughput assumptions.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing the final code.**\n\n<!-- -->**Checking implementation details.**\n\n<!-- -->**Reviewing the implementation.**\n\n<!-- -->**Drafting the final code.**\n\n<!-- -->**Reviewing the implementation.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Checking synthesis warnings.**\n\n<!-- -->**Checking synthesis constraints.**\n\n<!-- -->**Checking Verilator synthesis details.**\n\n<!-- -->**Checking protocol edge cases.**\n\n<!-- -->**Reviewing design assumptions.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing design tradeoffs.**\n\n<!-- -->**Checking synthesis constraints.**\n\n<!-- -->**Checking Verilator warnings.**\n\n<!-- -->**Checking Verilator width warnings.**\n\n<!-- -->**Checking Verilator synthesis edge cases.**\n\n<!-- -->Designed a cut-through output-queued design with per-output frame queues and round-robin arbitration, but implementation remains unverified.",
+ "cost_usd": 0.40095
+}

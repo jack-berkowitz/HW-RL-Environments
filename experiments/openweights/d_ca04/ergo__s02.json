@@ -1,0 +1,63 @@
+{
+ "task": "d_ca04_async_fifo_cdc",
+ "task_short": "d_ca04",
+ "kind": "design",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 2,
+ "expected_module": "async_fifo_cdc",
+ "prompt_sha256": "5d792731673c38cf32a369a0c37fef892c7f16de8caa75de385ec99725e93d86",
+ "task_text_hash": "758f205c499c7fd1",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T03:04:41Z",
+ "finished_utc": "2026-12-02T03:06:09Z",
+ "status": "ok",
+ "finish_reason": "stop",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796180681-OkPGgzNqx3ikSfvtTGAu",
+ "usage": {
+  "prompt_tokens": 5676,
+  "completion_tokens": 30010,
+  "total_tokens": 35686,
+  "cost": 0.099224576,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5672,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.099224576,
+   "upstream_inference_prompt_cost": 0.000191576,
+   "upstream_inference_completions_cost": 0.099033
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 28617,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "```systemverilog\nmodule async_fifo_cdc #(\n    parameter int DATA_W      = 32,\n    parameter int LOG_DEPTH   = 3,\n    parameter int SYNC_STAGES = 2\n) (\n    input  logic              wr_clk,\n    input  logic              wr_rst_n,\n    input  logic              wr_valid,\n    output logic              wr_ready,\n    input  logic [DATA_W-1:0] wr_data,\n\n    input  logic              rd_clk,\n    input  logic              rd_rst_n,\n    output logic              rd_valid,\n    input  logic              rd_ready,\n    output logic [DATA_W-1:0] rd_data\n);\n\n    localparam int DEPTH = (1 << LOG_DEPTH);\n    localparam int PTR_W = LOG_DEPTH + 1;\n\n    logic [DATA_W-1:0] mem [0:DEPTH-1];\n\n    // Binary pointers are used only inside their own clock domains.\n    logic [PTR_W-1:0] wr_bin;\n    logic [PTR_W-1:0] wr_gray;\n    logic [PTR_W-1:0] wr_bin_next;\n    logic [PTR_W-1:0] wr_gray_next;\n\n    logic [PTR_W-1:0] rd_bin;\n    logic [PTR_W-1:0] rd_gray;\n    logic [PTR_W-1:0] rd_bin_next;\n    logic [PTR_W-1:0] rd_gray_next;\n\n    // Gray-pointer synchronisers.  Only the last stage is used.\n    logic [PTR_W-1:0] rd_gray_sync [0:SYNC_STAGES-1];\n    logic [PTR_W-1:0] wr_gray_sync [0:SYNC_STAGES-1];\n    logic [PTR_W-1:0] rd_gray_synced;\n    logic [PTR_W-1:0] wr_gray_synced;\n\n    logic wr_full;\n    logic rd_empty;\n\n    integer wi;\n    integer ri;\n\n    always_comb begin\n        wr_bin_next  = wr_bin + 1'b1;\n        wr_gray_next = (wr_bin_next >> 1) ^ wr_bin_next;\n    end\n\n    always_comb begin\n        rd_bin_next  = rd_bin + 1'b1;\n        rd_gray_next = (rd_bin_next >> 1) ^ rd_bin_next;\n    end\n\n    // Write-domain pointer and read-pointer synchroniser.\n    always_ff @(posedge wr_clk or negedge wr_rst_n) begin\n        if (!wr_rst_n) begin\n            wr_bin <= {PTR_W{1'b0}};\n            wr_gray <= {PTR_W{1'b0}};\n            for (wi = 0; wi < SYNC_STAGES; wi = wi + 1) begin\n                rd_gray_sync[wi] <= {PTR_W{1'b0}};\n            end\n        end else begin\n            rd_gray_sync[0] <= rd_gray;\n            for (wi = 1; wi < SYNC_STAGES; wi = wi + 1) begin\n                rd_gray_sync[wi] <= rd_gray_sync[wi-1];\n            end\n\n            if (wr_valid && wr_ready) begin\n                wr_bin  <= wr_bin_next;\n                wr_gray <= wr_gray_next;\n            end\n        end\n    end\n\n    // The payload array is the FIFO's only beat storage.\n    always_ff @(posedge wr_clk) begin\n        if (wr_valid && wr_ready) begin\n            mem[wr_bin[LOG_DEPTH-1:0]] <= wr_data;\n        end\n    end\n\n    // Read-domain pointer and write-pointer synchroniser.\n    always_ff @(posedge rd_clk or negedge rd_rst_n) begin\n        if (!rd_rst_n) begin\n            rd_bin <= {PTR_W{1'b0}};\n            rd_gray <= {PTR_W{1'b0}};\n            for (ri = 0; ri < SYNC_STAGES; ri = ri + 1) begin\n                wr_gray_sync[ri] <= {PTR_W{1'b0}};\n            end\n        end else begin\n            wr_gray_sync[0] <= wr_gray;\n            for (ri = 1; ri < SYNC_STAGES; ri = ri + 1) begin\n                wr_gray_sync[ri] <= wr_gray_sync[ri-1];\n            end\n\n            if (rd_valid && rd_ready) begin\n                rd_bin  <= rd_bin_next;\n                rd_gray <= rd_gray_next;\n            end\n        end\n    end\n\n    always_comb begin\n        rd_gray_synced = rd_gray_sync[SYNC_STAGES-1];\n\n        // Full means that the write pointer is exactly one lap ahead of\n        // the synchronised read pointer.  Comparing the current pointers\n        // (rather than the next write pointer) gives exactly DEPTH entries.\n        wr_full = (wr_gray == {~rd_gray_synced[PTR_W-1],\n                               ~rd_gray_synced[PTR_W-2],\n                                rd_gray_synced[PTR_W-3:0]});\n\n        wr_ready = wr_rst_n && !wr_full;\n    end\n\n    always_comb begin\n        wr_gray_synced = wr_gray_sync[SYNC_STAGES-1];\n\n        rd_empty = (rd_gray == wr_gray_synced);\n        rd_valid = rd_rst_n && !rd_empty;\n        rd_data  = mem[rd_bin[LOG_DEPTH-1:0]];\n    end\n\nendmodule\n```",
+ "reasoning": "**Planning the implementation.**\n\n<!-- -->**Analyzing FIFO requirements.**\n\n<!-- -->**Planning reset handling.**\n\n<!-- -->**Checking reset timing.**\n\n<!-- -->**Checking reset synchronization.**\n\n<!-- -->**Checking pointer synchronization.**\n\n<!-- -->**Verifying pointer and memory design.**\n\n<!-- -->**Reviewing reset and synchronization.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Verifying synchronizer safety.**\n\n<!-- -->**Checking pointer edge cases.**\n\n<!-- -->**Reviewing reset and synchronization.**\n\n<!-- -->**Checking reset timing.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking synthesis constraints.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking design details.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking design assumptions.**\n\n<!-- -->**Preparing the response.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->Drafted a standard async FIFO design with Gray pointers and staggered resets, pending verification.",
+ "sv": "experiments/openweights/d_ca04/ergo__s02.sv",
+ "sv_sha256_16": "21679b3670d14a99",
+ "cost_usd": 0.099224576
+}

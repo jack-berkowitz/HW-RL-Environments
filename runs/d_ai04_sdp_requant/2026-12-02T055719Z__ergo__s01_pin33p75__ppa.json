@@ -1,0 +1,20 @@
+{
+  "build_config_fields": " PLATFORM=sky130hd; DESIGN_NAME=sdp_requant; CORE_UTILIZATION=10; PLACE_DENSITY=0.50; TNS_END_PERCENT=100; SYNTH_HDL_FRONTEND=slang; SYNTH_MEMORY_MAX_BITS=65536; ABC_CLOCK_PERIOD_IN_PS=33750; ASPECT_RATIO=<unset>; CORE_MARGIN=<unset>; sdc.clk_period=40.0; override.CLK_PERIOD_NS=33.75; note.abc_runtime_target_ps=33750;",
+  "build_config_hash": "83088234b2c846ea",
+  "clk_period_ns": "33.75",
+  "correctness_gate": "passed:2026-12-02T045345Z__ergo__s01__sim.json",
+  "design_area_um2": "141272",
+  "git_sha": "e9a0f9e64cd27d106739f50d7fcd65e834804608-dirty",
+  "kind": "ppa",
+  "label": "ergo__s01_pin33p75",
+  "orfs_nickname": "d_ai04_cand_ergo__s01_pin33p75",
+  "pdk": "sky130hd",
+  "power_w": "1.63e-01",
+  "status": "completed",
+  "submission": "experiments/openweights/d_ai04/ergo__s01.sv",
+  "submission_sha256_16": "5d91c96e07883aa1",
+  "synth_area_um2": "117366.313600",
+  "task": "d_ai04_sdp_requant",
+  "timestamp_utc": "2026-12-02T05:57:19Z",
+  "wns_ns": "6.2277"
+}

@@ -1,0 +1,12 @@
+{
+  "build_error": "does not declare module dw_downsizer_tb",
+  "build_status": "wrong_module_name",
+  "git_sha": "e9a0f9e64cd27d106739f50d7fcd65e834804608-dirty",
+  "kind": "sim",
+  "label": "ergo__s03",
+  "submission": "experiments/openweights/v_ca06/ergo__s03.sv",
+  "submission_sha256_16": "ac42a030c8058ae7",
+  "task": "v_ca06_axi_dw_downsizer",
+  "task_text_hash": "2f63b738ee5baf99",
+  "timestamp_utc": "2026-12-02T04:55:23Z"
+}

@@ -1,0 +1,20 @@
+{
+  "build_config_fields": " PLATFORM=sky130hd; DESIGN_NAME=fp_multifmt_fma; CORE_UTILIZATION=10; PLACE_DENSITY=0.50; TNS_END_PERCENT=100; SYNTH_HDL_FRONTEND=slang; SYNTH_MEMORY_MAX_BITS=65536; ABC_CLOCK_PERIOD_IN_PS=70500; ASPECT_RATIO=<unset>; CORE_MARGIN=<unset>; sdc.clk_period=65.0; override.CLK_PERIOD_NS=70.5; note.abc_runtime_target_ps=70500;",
+  "build_config_hash": "fbb87c306247866a",
+  "clk_period_ns": "70.5",
+  "correctness_gate": "passed:2026-12-02T045405Z__ergo__s03__sim.json",
+  "design_area_um2": "713857",
+  "git_sha": "e9a0f9e64cd27d106739f50d7fcd65e834804608-dirty",
+  "kind": "ppa",
+  "label": "ergo__s03_pin70p5",
+  "orfs_nickname": "d_dsp03_cand_ergo__s03_pin70p5",
+  "pdk": "sky130hd",
+  "power_w": "9.98e-01",
+  "status": "completed",
+  "submission": "experiments/openweights/d_dsp03/ergo__s03.sv",
+  "submission_sha256_16": "442a5e6295a3b4db",
+  "synth_area_um2": "371231.040000",
+  "task": "d_dsp03_multifmt_fma",
+  "timestamp_utc": "2026-12-02T09:17:29Z",
+  "wns_ns": "-2.47123"
+}

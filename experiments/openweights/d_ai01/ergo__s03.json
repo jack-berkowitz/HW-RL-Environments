@@ -1,0 +1,61 @@
+{
+ "task": "d_ai01_fp16_gemm_array",
+ "task_short": "d_ai01",
+ "kind": "design",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 3,
+ "expected_module": "fp16_gemm_array",
+ "prompt_sha256": "8c94e488bf1d9eaaabb1d9913d0dc2de43e689eebad41c79fad12ece81ded989",
+ "task_text_hash": "b62c72cf684c1eff",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T02:52:53Z",
+ "finished_utc": "2026-12-02T02:59:03Z",
+ "status": "truncated",
+ "finish_reason": "length",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796179973-9Uu2vTibEboseWmMCdYx",
+ "usage": {
+  "prompt_tokens": 13578,
+  "completion_tokens": 131072,
+  "total_tokens": 144650,
+  "cost": 0.45120625,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 13574,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.45120625,
+   "upstream_inference_prompt_cost": 0.01866865,
+   "upstream_inference_completions_cost": 0.4325376
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 131072,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "",
+ "reasoning": "**Planning the implementation.**\n\n<!-- -->**Analyzing feedback timing.**\n\n<!-- -->**Deriving feedback timing.**\n\n<!-- -->**Planning the pipeline implementation.**\n\n<!-- -->**Designing the FMA implementation.**\n\n<!-- -->**Analyzing rounding edge cases.**\n\n<!-- -->**Planning edge-case handling.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Planning rounding implementation.**\n\n<!-- -->**Deriving rounding algorithm.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Planning rounding and edge-case handling.**\n\n<!-- -->**Planning rounding and overflow logic.**\n\n<!-- -->**Planning pipeline timing.**\n\n<!-- -->**Designing the pipeline core.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Planning pipeline wiring.**\n\n<!-- -->**Checking pipeline edge cases.**\n\n<!-- -->**Planning the status pipeline.**\n\n<!-- -->**Planning flush handling.**\n\n<!-- -->**Checking flush timing.**\n\n<!-- -->**Verifying flush logic.**\n\n<!-- -->**Checking edge-case behavior.**\n\n<!-- -->**Verifying rounding logic.**\n\n<!-- -->**Planning rounding edge cases.**\n\n<!-- -->**Planning rounding and special-case logic.**\n\n<!-- -->**Designing the rounding module.**\n\n<!-- -->**Planning rounding logic.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Debugging exponent calculations.**\n\n<!-- -->**Checking exponent edge cases.**\n\n<!-- -->**Re-evaluating overflow thresholds.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Verifying rounding thresholds.**\n\n<!-- -->**Checking rounding and overflow.**\n\n<!-- -->**Verifying pipeline edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking pipeline correctness.**\n\n<!-- -->**Reviewing implementation details.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing implementation details.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Verifying implementation details.**\n\n<!-- -->**Reviewing edge cases.**\n\n<!-- -->**Checking timing assumptions.**\n\n<!-- -->**Verifying edge cases.**\n\n<!-- -->**Planning the rounding logic.**\n\n<!-- -->**Checking rounding edge cases.**\n\n<!-- -->**Reviewing rounding edge cases.**\n\n<!-- -->**Planning rounding implementation.**\n\n<!-- -->**Reviewing rounding edge cases.**\n\n<!-- -->**Checking timing assumptions.**\n\n<!-- -->**Reviewing edge cases.**\n\n<!-- -->**Checking corner cases.**\n\n<!-- -->Derived a fixed-point FMA design with pipeline timing, but implementation and testing remain unverified.",
+ "cost_usd": 0.45120625
+}

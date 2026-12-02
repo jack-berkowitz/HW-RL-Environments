@@ -1,0 +1,61 @@
+{
+ "task": "v_ca07_clk_int_div",
+ "task_short": "v_ca07",
+ "kind": "verification",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 1,
+ "expected_module": "clk_ratio_div_tb",
+ "prompt_sha256": "2f4d9ee7ee314d106e7000e0e267c748fdd836808915eb1137cce6cf8f63812b",
+ "task_text_hash": "0d5cc8575568fdb1",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T03:13:06Z",
+ "finished_utc": "2026-12-02T03:19:35Z",
+ "status": "truncated",
+ "finish_reason": "length",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796181187-Y3m52630iGuCl42sO3dB",
+ "usage": {
+  "prompt_tokens": 6180,
+  "completion_tokens": 131072,
+  "total_tokens": 137252,
+  "cost": 0.40094,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 6176,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.40094,
+   "upstream_inference_prompt_cost": 0.007724,
+   "upstream_inference_completions_cost": 0.393216
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 131072,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "",
+ "reasoning": "**Planning the testbench.**\n\n<!-- -->**Planning edge-case checks.**\n\n<!-- -->**Planning handshake and gating checks.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Planning edge-case handling.**\n\n<!-- -->**Planning counter checks.**\n\n<!-- -->**Planning test timing.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test cases.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning handshake test checks.**\n\n<!-- -->**Planning handshake test implementation.**\n\n<!-- -->**Reviewing handshake timing logic.**\n\n<!-- -->**Planning handshake validation checks.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Planning test sequence.**\n\n<!-- -->**Planning gating test checks.**\n\n<!-- -->**Planning gating test implementation.**\n\n<!-- -->**Planning timing checks.**\n\n<!-- -->**Planning reset tests.**\n\n<!-- -->**Planning reset and test checks.**\n\n<!-- -->**Reviewing test timing.**\n\n<!-- -->**Planning test checks.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning gating test checks.**\n\n<!-- -->**Planning gating test implementation.**\n\n<!-- -->**Planning test diagnostics.**\n\n<!-- -->**Planning test implementation.**\n\n<!-- -->**Reviewing test timing assumptions.**\n\n<!-- -->**Checking gating edge cases.**\n\n<!-- -->**Planning gating monitor changes.**\n\n<!-- -->**Analyzing gating monitor edge cases.**\n\n<!-- -->**Planning gating monitor changes.**\n\n<!-- -->**Analyzing gating monitor edge cases.**\n\n<!-- -->**Planning gating monitor changes.**\n\n<!-- -->**Planning gating monitor simplification.**\n\n<!-- -->**Reviewing gating monitor logic.**\n\n<!-- -->**Planning gating monitor changes.**\n\n<!-- -->**Refining gating monitor logic.**\n\n<!-- -->**Reviewing gating edge cases.**\n\n<!-- -->**Planning the test sequence.**\n\n<!-- -->**Reviewing test timing.**\n\n<!-- -->**Planning the test sequence.**\n\n<!-- -->**Checking test scenarios.**\n\n<!-- -->**Planning the testbench.**\n\n<!-- -->**Reviewing testbench logic.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Reviewing testbench timing logic.**\n\n<!-- -->**Planning timing fix details.**\n\n<!-- -->**Checking timing edge cases.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Reviewing testbench checks.**\n\n<!-- -->**Planning the testbench checks.**\n\n<!-- -->**Reviewing testbench checks.**\n\n<!-- -->**Checking timing edge cases.**\n\n<!-- -->**Planning measurement fix.**\n\n<!-- -->**Checking measurement edge cases.**\n\n<!-- -->**Planning measurement race handling.**\n\n<!-- -->**Planning measurement race fixes.**\n\n<!-- -->**Planning measurement helper changes.**\n\n<!-- -->**Planning helper and counter logic.**\n\n<!-- -->**Checking counter edge cases.**\n\n<!-- -->**Planning counter test coverage.**\n\n<!-- -->**Reviewing gating edge cases.**\n\n<!-- -->**Planning gating edge-case handling.**\n\n<!-- -->**Planning a sampling monitor.**\n\n<!-- -->**Weighing monitor timing options.**\n\n<!-- -->**Planning the monitor implementation.**\n\n<!-- -->**Planning the gating monitor.**\n\n<!-- -->**Refining the gating monitor.**\n\n<!-- -->**Analyzing gating timing edge cases.**\n\n<!-- -->**Evaluating gating edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking timing assumptions.**\n\n<!-- -->**Reviewing timing edge cases.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Checking testbench timing assumptions.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Checking reset timing.**\n\n<!-- -->**Analyzing reset race conditions.**\n\n<!-- -->**Checking reset timing assumptions.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Checking test timing.**\n\n<!-- -->**Checking reset timing.**\n\n<!-- -->**Checking edge-case timing.**\n\n<!-- -->**Planning edge-case handling.**\n\n<!-- -->**Refining gating timing assumptions.**\n\n<!-- -->**Checking timing edge cases.**\n\n<!-- -->**Evaluating edge-case tradeoffs.**\n\n<!-- -->**Checking implementation details.**\n\n<!-- -->**Reviewing edge cases.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking implementation details.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Checking test edge cases.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Checking test logic.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Planning testbench adjustments.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Planning the testbench implementation.**\n\n<!-- -->**Drafting the testbench code.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Reviewing testbench timing assumptions.**\n\n<!-- -->Drafted a clock-divider testbench design, but no code was written or tested.",
+ "cost_usd": 0.40094
+}

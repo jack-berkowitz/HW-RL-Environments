@@ -139,6 +139,10 @@ def one(job, cfg, key, budget, timeout):
         return tag, t["short"], n, "skipped_budget", 0.0
     m = cfg["models"][tag]
     params = dict(cfg["defaults"], **m.get("params", {}))
+    # null in a model's params REMOVES that default instead of sending it: a
+    # provider that rejects temperature/top_p would otherwise be filtered out by
+    # require_parameters. What was actually sent is still recorded below.
+    params = {k: v for k, v in params.items() if v is not None}
     prompt = open(t["paste"], encoding="utf-8").read()
     payload = {"model": m["slug"], "messages": [{"role": "user", "content": prompt}],
                "usage": {"include": True}, **params}

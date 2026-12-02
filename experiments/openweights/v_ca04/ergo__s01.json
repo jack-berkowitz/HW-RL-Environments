@@ -1,0 +1,61 @@
+{
+ "task": "v_ca04_stream_xbar",
+ "task_short": "v_ca04",
+ "kind": "verification",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 1,
+ "expected_module": "route_xbar_tb",
+ "prompt_sha256": "d8908b7648b4232717ac32f05bcc3d9bd8de8cc6589727acafcee9e23452e45d",
+ "task_text_hash": "dce75b0677d07f7f",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T04:23:51Z",
+ "finished_utc": "2026-12-02T04:30:01Z",
+ "status": "truncated",
+ "finish_reason": "length",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796185431-GIIePAjw5FsRtR3dHlAK",
+ "usage": {
+  "prompt_tokens": 4855,
+  "completion_tokens": 131072,
+  "total_tokens": 135927,
+  "cost": 0.39928375,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 4851,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.39928375,
+   "upstream_inference_prompt_cost": 0.00606775,
+   "upstream_inference_completions_cost": 0.393216
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 131072,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "",
+ "reasoning": "**Planning the testbench.**\n\n<!-- -->**Planning the checker.**\n\n<!-- -->**Planning checker timing.**\n\n<!-- -->**Planning handshake test scenarios.**\n\n<!-- -->**Designing the testbench.**\n\n<!-- -->**Planning the checker logic.**\n\n<!-- -->**Planning the scoreboard implementation.**\n\n<!-- -->**Designing the reset handling.**\n\n<!-- -->**Planning liveness monitoring.**\n\n<!-- -->**Planning test stimulus.**\n\n<!-- -->**Planning test timing.**\n\n<!-- -->**Planning fairness tests.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Planning reset test implementation.**\n\n<!-- -->**Planning reset race checks.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Planning verification checks.**\n\n<!-- -->**Planning verification design.**\n\n<!-- -->**Reviewing design constraints.**\n\n<!-- -->**Planning the verification approach.**\n\n<!-- -->**Checking design constraints.**\n\n<!-- -->**Reviewing design constraints.**\n\n<!-- -->**Planning the testbench.**\n\n<!-- -->**Planning the stimulus details.**\n\n<!-- -->**Planning the testbench implementation.**\n\n<!-- -->**Reviewing testbench design details.**\n\n<!-- -->**Checking monitor edge cases.**\n\n<!-- -->**Planning fairness test scenarios.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Planning reset test implementation.**\n\n<!-- -->**Planning reset and test checks.**\n\n<!-- -->**Analyzing test scenarios.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Planning fault injection tests.**\n\n<!-- -->**Analyzing fault scenarios.**\n\n<!-- -->**Planning the testbench.**\n\n<!-- -->**Planning the testbench implementation.**\n\n<!-- -->**Planning reset and testbench initialization.**\n\n<!-- -->**Planning initialization race fixes.**\n\n<!-- -->**Planning scoreboard checks.**\n\n<!-- -->**Planning scoreboard and fairness checks.**\n\n<!-- -->**Planning stall test logic.**\n\n<!-- -->**Planning stall test timing.**\n\n<!-- -->**Planning stall test tasks.**\n\n<!-- -->**Planning fairness test tasks.**\n\n<!-- -->**Planning fairness test scenarios.**\n\n<!-- -->**Planning fairness test timing.**\n\n<!-- -->**Planning reset handling.**\n\n<!-- -->**Planning reset test sequence.**\n\n<!-- -->**Reviewing test sequence details.**\n\n<!-- -->**Planning the test sequence.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Checking reset test timing.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Planning reset test implementation.**\n\n<!-- -->**Checking reset timing.**\n\n<!-- -->**Planning the testbench.**\n\n<!-- -->**Checking testbench design.**\n\n<!-- -->**Planning the testbench implementation.**\n\n<!-- -->**Checking reset timing.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Checking fairness assumptions.**\n\n<!-- -->**Planning fairness tests.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Planning additional test cases.**\n\n<!-- -->**Designing test scenarios.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Reviewing test design.**\n\n<!-- -->**Checking design assumptions.**\n\n<!-- -->**Checking simulation assumptions.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Reviewing test edge cases.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Checking test scenarios.**\n\n<!-- -->**Reviewing reset timing.**\n\n<!-- -->**Checking race conditions.**\n\n<!-- -->**Checking timing assumptions.**\n\n<!-- -->**Checking race conditions.**\n\n<!-- -->**Checking Verilator width warnings.**\n\n<!-- -->**Checking timing and width risks.**\n\n<!-- -->**Checking width and timing risks.**\n\n<!-- -->**Checking Verilator width warnings.**\n\n<!-- -->**Checking width and indexing.**\n\n<!-- -->**Checking width and reset logic.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Planning token design.**\n\n<!-- -->**Designing payload encoding.**\n\n<!-- -->**Designing payload bit patterns.**\n\n<!-- -->**Planning payload encoding.**\n\n<!-- -->**Planning payload test coverage.**\n\n<!-- -->**Planning test pattern updates.**\n\n<!-- -->**Planning test coverage details.**\n\n<!-- -->**Designing test patterns.**\n\n<!-- -->**Planning test coverage.**\n\n<!-- -->**Designing payload encoding.**\n\n<!-- -->**Verifying payload encoding.**\n\n<!-- -->**Planning stress test coverage.**\n\n<!-- -->**Refining stress test parameters.**\n\n<!-- -->**Planning reset test coverage.**\n\n<!-- -->**Planning async reset test.**\n\n<!-- -->**Planning async reset checks.**\n\n<!-- -->**Planning the testbench.**\n\n<!-- -->**Assessing testbench risks.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking design assumptions.**\n\n<!-- -->**Planning the testbench.**\n\n<!-- -->**Reviewing testbench correctness.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Planning testbench fixes.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Reviewing design assumptions.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Checking test edge cases.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Checking design assumptions.**\n\n<!-- -->**Drafting the testbench.**\n\n<!-- -->**Checking testbench correctness.**\n\n<!-- -->**Planning the testbench implementation.**\n\n<!-- -->**Checking testbench correctness.**\n\n<!-- -->**Drafting the testbench.**\n\n<!-- -->**Planning the test scenarios.**\n\n<!-- -->**Checking test race conditions.**\n\n<!-- -->**Planning test synchronization.**\n\n<!-- -->**Planning reset-test synchronization.**\n\n<!-- -->**Planning the reset-test fix.**\n\n<!-- -->**Planning the race fix.**\n\n<!-- -->**Checking race conditions.**\n\n<!-- -->**Planning the verification fix.**\n\n<!-- -->**Checking timing edge cases.**\n\n<!-- -->**Reviewing race conditions.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Planning async reset checks.**\n\n<!-- -->**Planning async reset testbench.**\n\n<!-- -->**Planning async reset check.**\n\n<!-- -->**Designing async reset check.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Reviewing testbench checks.**\n\n<!-- -->**Reviewing implementation constraints.**\n\n<!-- -->**Planning the final implementation.**\n\n<!-- -->**Checking timing assumptions.**\n\n<!-- -->**Reviewing reset timing.**\n\n<!-- -->**Checking reset scheduling.**\n\n<!-- -->**Analyzing reset race conditions.**\n\n<!-- -->**Planning async reset checks.**\n\n<!-- -->Drafted a testbench design with unique tokens and scoreboard checks, pending verification.",
+ "cost_usd": 0.39928375
+}

@@ -1,0 +1,61 @@
+{
+ "task": "v_nw02_axi_atop_filter",
+ "task_short": "v_nw02",
+ "kind": "verification",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 3,
+ "expected_module": "atop_filter_tb",
+ "prompt_sha256": "6b1c284623f70e268c8852f318ec8987826075b4a336c376b97dd805276f15d1",
+ "task_text_hash": "90f7b34382e396f4",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T04:41:03Z",
+ "finished_utc": "2026-12-02T04:47:03Z",
+ "status": "truncated",
+ "finish_reason": "length",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796186463-I2WxcQRNwapbnXGqWHzQ",
+ "usage": {
+  "prompt_tokens": 10539,
+  "completion_tokens": 131072,
+  "total_tokens": 141611,
+  "cost": 0.39353605,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10535,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.39353605,
+   "upstream_inference_prompt_cost": 0.00032005,
+   "upstream_inference_completions_cost": 0.393216
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 131072,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "",
+ "reasoning": "**Planning the testbench.**\n\n<!-- -->**Planning atomic write tests.**\n\n<!-- -->**Planning test harness changes.**\n\n<!-- -->**Planning testbench monitoring.**\n\n<!-- -->**Planning monitor checks.**\n\n<!-- -->**Planning handshake checks.**\n\n<!-- -->**Planning response checks.**\n\n<!-- -->**Planning handshake checks.**\n\n<!-- -->**Planning handshake and test checks.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning atomic write tests.**\n\n<!-- -->**Planning write-bound test checks.**\n\n<!-- -->**Planning write-order tests.**\n\n<!-- -->**Planning response monitoring.**\n\n<!-- -->**Planning handshake monitoring.**\n\n<!-- -->**Designing handshake checks.**\n\n<!-- -->**Planning handshake testbench.**\n\n<!-- -->**Planning testbench stimulus.**\n\n<!-- -->**Planning testbench stimulus details.**\n\n<!-- -->**Planning stimulus helper tasks.**\n\n<!-- -->**Planning testbench tasks.**\n\n<!-- -->**Planning atomic test scenarios.**\n\n<!-- -->**Analyzing test scenarios.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning reset test sequence.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Planning reset test sequence.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Planning monitor checks.**\n\n<!-- -->**Planning monitor test cases.**\n\n<!-- -->**Planning test sequence.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning mixed traffic tests.**\n\n<!-- -->**Planning reset handling.**\n\n<!-- -->**Planning reset test scenarios.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Planning testbench structure.**\n\n<!-- -->**Planning manual test scenarios.**\n\n<!-- -->**Planning manual test stimulus.**\n\n<!-- -->**Planning reset test.**\n\n<!-- -->**Planning reset test details.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Reviewing test expectations.**\n\n<!-- -->**Checking design assumptions.**\n\n<!-- -->**Analyzing backpressure edge cases.**\n\n<!-- -->**Analyzing backpressure timing behavior.**\n\n<!-- -->**Checking protocol test assumptions.**\n\n<!-- -->**Planning the test stimulus.**\n\n<!-- -->**Planning atomic test scenarios.**\n\n<!-- -->**Planning atomic test timing.**\n\n<!-- -->**Planning atomic test sequences.**\n\n<!-- -->**Planning backpressure test sequence.**\n\n<!-- -->**Planning backpressure test cases.**\n\n<!-- -->**Planning backpressure test scenarios.**\n\n<!-- -->**Planning backpressure test implementation.**\n\n<!-- -->**Planning backpressure test verification.**\n\n<!-- -->**Planning backpressure test implementation.**\n\n<!-- -->**Reviewing test logic.**\n\n<!-- -->**Planning the test monitor.**\n\n<!-- -->**Checking handshake logic.**\n\n<!-- -->**Planning the monitor implementation.**\n\n<!-- -->**Reviewing monitor reset logic.**\n\n<!-- -->**Planning monitor test checks.**\n\n<!-- -->**Planning handshake and deadline checks.**\n\n<!-- -->**Checking testbench checks.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Planning monitor checks.**\n\n<!-- -->**Planning monitor test cases.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Planning testbench timing fixes.**\n\n<!-- -->**Planning testbench monitor logic.**\n\n<!-- -->**Designing monitor test scenarios.**\n\n<!-- -->**Planning monitor test logic.**\n\n<!-- -->**Designing monitor handshake checks.**\n\n<!-- -->**Writing monitor task code.**\n\n<!-- -->**Checking handshake logic.**\n\n<!-- -->**Reviewing reset test logic.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Planning reset and test checks.**\n\n<!-- -->**Planning testbench timing.**\n\n<!-- -->**Planning testbench timing details.**\n\n<!-- -->**Planning testbench implementation.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test stimulus.**\n\n<!-- -->**Planning backpressure test checks.**\n\n<!-- -->**Reviewing test timing assumptions.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Planning the final file.**\n\n<!-- -->**Drafting the final file.**\n\n<!-- -->**Writing the test code.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning test sequences.**\n\n<!-- -->**Planning testbench checks.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Planning monitor checks.**\n\n<!-- -->**Planning monitor and reset checks.**\n\n<!-- -->**Reviewing test scenarios.**\n\n<!-- -->**Planning testbench changes.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Checking testbench edge cases.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Planning test scenarios.**\n\n<!-- -->**Planning manual test scenarios.**\n\n<!-- -->**Planning test implementation.**\n\n<!-- -->**Reviewing test design.**\n\n<!-- -->**Planning test execution.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Checking test timing assumptions.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Reviewing test coverage.**\n\n<!-- -->**Checking test assumptions.**\n\n<!-- -->**Reviewing test assumptions.**\n\n<!-- -->**Checking testbench assumptions.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Checking testbench timing assumptions.**\n\n<!-- -->**Reviewing testbench assumptions.**\n\n<!-- -->**Planning reset test checks.**\n\n<!-- -->**Planning testbench timing.**\n\n<!-- -->**Planning testbench timing checks.**\n\n<!-- -->**Planning testbench timing fixes.**\n\n<!-- -->**Planning testbench timing changes.**\n\n<!-- -->**Planning testbench wait logic.**\n\n<!-- -->**Planning additional test cases.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Reviewing testbench implementation.**\n\n<!-- -->**Reviewing testbench edge cases.**\n\n<!-- -->**Reviewing testbench design.**\n\n<!-- -->**Reviewing timing assumptions.**\n\n<!-- -->**Reviewing testbench race conditions.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->Drafted a comprehensive testbench design covering all spec clauses, with tests planned but not yet run.",
+ "cost_usd": 0.39353605
+}

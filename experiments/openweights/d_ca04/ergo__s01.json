@@ -1,0 +1,63 @@
+{
+ "task": "d_ca04_async_fifo_cdc",
+ "task_short": "d_ca04",
+ "kind": "design",
+ "model_tag": "ergo",
+ "model_slug": "amazon/ergo-1.0",
+ "model_label": "Amazon Ergo",
+ "sample": 1,
+ "expected_module": "async_fifo_cdc",
+ "prompt_sha256": "5d792731673c38cf32a369a0c37fef892c7f16de8caa75de385ec99725e93d86",
+ "task_text_hash": "758f205c499c7fd1",
+ "params_sent": {
+  "model": "amazon/ergo-1.0",
+  "usage": {
+   "include": true
+  },
+  "max_tokens": 131072,
+  "reasoning": {
+   "max_tokens": 96000
+  },
+  "provider": {
+   "require_parameters": true,
+   "only": [
+    "Amazon Bedrock"
+   ]
+  }
+ },
+ "started_utc": "2026-12-02T03:04:05Z",
+ "finished_utc": "2026-12-02T03:05:43Z",
+ "status": "ok",
+ "finish_reason": "stop",
+ "provider": "Amazon Bedrock",
+ "response_model": "amazon/ergo-1.0",
+ "response_id": "gen-1796180645-scBDlKw0v9W14qR34puA",
+ "usage": {
+  "prompt_tokens": 5676,
+  "completion_tokens": 32961,
+  "total_tokens": 38637,
+  "cost": 0.1165747,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 5672,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.1165747,
+   "upstream_inference_prompt_cost": 0.0078034,
+   "upstream_inference_completions_cost": 0.1087713
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 31332,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "content": "```systemverilog\nmodule async_fifo_cdc #(\n    parameter int DATA_W      = 32,\n    parameter int LOG_DEPTH   = 3,\n    parameter int SYNC_STAGES = 2\n) (\n    input  logic              wr_clk,\n    input  logic              wr_rst_n,\n    input  logic              wr_valid,\n    output logic              wr_ready,\n    input  logic [DATA_W-1:0] wr_data,\n\n    input  logic              rd_clk,\n    input  logic              rd_rst_n,\n    output logic              rd_valid,\n    input  logic              rd_ready,\n    output logic [DATA_W-1:0] rd_data\n);\n\n    localparam int DEPTH = (1 << LOG_DEPTH);\n    localparam int PTR_W = LOG_DEPTH + 1;\n\n    logic [DATA_W-1:0] mem [0:DEPTH-1];\n\n    logic [PTR_W-1:0] wr_bin_reg;\n    logic [PTR_W-1:0] wr_gray_reg;\n    logic [PTR_W-1:0] rd_bin_reg;\n    logic [PTR_W-1:0] rd_gray_reg;\n\n    logic [PTR_W-1:0] rd_gray_sync [0:SYNC_STAGES-1];\n    logic [PTR_W-1:0] wr_gray_sync [0:SYNC_STAGES-1];\n\n    logic wr_full_reg;\n    logic rd_empty_reg;\n\n    wire wr_fire;\n    wire rd_fire;\n\n    wire [PTR_W-1:0] wr_bin_next;\n    wire [PTR_W-1:0] wr_gray_next;\n    wire [PTR_W-1:0] rd_bin_next;\n    wire [PTR_W-1:0] rd_gray_next;\n\n    wire [PTR_W-1:0] rd_gray_in_wr;\n    wire [PTR_W-1:0] wr_gray_in_rd;\n\n    wire wr_full_next;\n    wire rd_empty_next;\n\n    assign wr_ready = wr_rst_n & ~wr_full_reg;\n    assign rd_valid = rd_rst_n & ~rd_empty_reg;\n\n    assign rd_data = mem[rd_bin_reg[LOG_DEPTH-1:0]];\n\n    assign wr_fire = wr_valid & wr_ready;\n    assign rd_fire = rd_valid & rd_ready;\n\n    assign wr_bin_next  = wr_fire ? (wr_bin_reg + 1'b1) : wr_bin_reg;\n    assign wr_gray_next = (wr_bin_next >> 1) ^ wr_bin_next;\n\n    assign rd_bin_next  = rd_fire ? (rd_bin_reg + 1'b1) : rd_bin_reg;\n    assign rd_gray_next = (rd_bin_next >> 1) ^ rd_bin_next;\n\n    assign rd_gray_in_wr = rd_gray_sync[SYNC_STAGES-1];\n    assign wr_gray_in_rd = wr_gray_sync[SYNC_STAGES-1];\n\n    assign wr_full_next =\n        (wr_gray_next == {~rd_gray_in_wr[PTR_W-1],\n                          ~rd_gray_in_wr[PTR_W-2],\n                           rd_gray_in_wr[PTR_W-3:0]});\n\n    assign rd_empty_next = (rd_gray_next == wr_gray_in_rd);\n\n    generate\n        for (genvar s = 0; s < SYNC_STAGES; s++) begin : g_sync_rd_to_wr\n            if (s == 0) begin : g_first\n                always_ff @(posedge wr_clk or negedge wr_rst_n) begin\n                    if (!wr_rst_n)\n                        rd_gray_sync[s] <= {PTR_W{1'b0}};\n                    else\n                        rd_gray_sync[s] <= rd_gray_reg;\n                end\n            end else begin : g_rest\n                always_ff @(posedge wr_clk or negedge wr_rst_n) begin\n                    if (!wr_rst_n)\n                        rd_gray_sync[s] <= {PTR_W{1'b0}};\n                    else\n                        rd_gray_sync[s] <= rd_gray_sync[s-1];\n                end\n            end\n        end\n    endgenerate\n\n    generate\n        for (genvar t = 0; t < SYNC_STAGES; t++) begin : g_sync_wr_to_rd\n            if (t == 0) begin : g_first\n                always_ff @(posedge rd_clk or negedge rd_rst_n) begin\n                    if (!rd_rst_n)\n                        wr_gray_sync[t] <= {PTR_W{1'b0}};\n                    else\n                        wr_gray_sync[t] <= wr_gray_reg;\n                end\n            end else begin : g_rest\n                always_ff @(posedge rd_clk or negedge rd_rst_n) begin\n                    if (!rd_rst_n)\n                        wr_gray_sync[t] <= {PTR_W{1'b0}};\n                    else\n                        wr_gray_sync[t] <= wr_gray_sync[t-1];\n                end\n            end\n        end\n    endgenerate\n\n    always_ff @(posedge wr_clk or negedge wr_rst_n) begin\n        if (!wr_rst_n) begin\n            wr_bin_reg  <= {PTR_W{1'b0}};\n            wr_gray_reg <= {PTR_W{1'b0}};\n            wr_full_reg <= 1'b0;\n        end else begin\n            wr_bin_reg  <= wr_bin_next;\n            wr_gray_reg <= wr_gray_next;\n            wr_full_reg <= wr_full_next;\n        end\n    end\n\n    always_ff @(posedge rd_clk or negedge rd_rst_n) begin\n        if (!rd_rst_n) begin\n            rd_bin_reg   <= {PTR_W{1'b0}};\n            rd_gray_reg  <= {PTR_W{1'b0}};\n            rd_empty_reg <= 1'b1;\n        end else begin\n            rd_bin_reg   <= rd_bin_next;\n            rd_gray_reg  <= rd_gray_next;\n            rd_empty_reg <= rd_empty_next;\n        end\n    end\n\n    always_ff @(posedge wr_clk) begin\n        if (wr_fire) begin\n            mem[wr_bin_reg[LOG_DEPTH-1:0]] <= wr_data;\n        end\n    end\n\nendmodule\n```",
+ "reasoning": "**Planning the module.**\n\n<!-- -->**Designing the handshake.**\n\n<!-- -->**Checking reset timing.**\n\n<!-- -->**Analyzing FIFO design details.**\n\n<!-- -->**Checking FIFO timing logic.**\n\n<!-- -->**Reviewing reset timing edge cases.**\n\n<!-- -->**Designing the memory module.**\n\n<!-- -->**Checking reset timing.**\n\n<!-- -->**Verifying reset edge cases.**\n\n<!-- -->**Reviewing reset timing.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Reviewing reset timing.**\n\n<!-- -->**Planning the implementation.**\n\n<!-- -->**Checking design assumptions.**\n\n<!-- -->**Checking Verilog generation details.**\n\n<!-- -->**Planning the Verilog implementation.**\n\n<!-- -->**Checking design correctness.**\n\n<!-- -->**Reviewing timing assumptions.**\n\n<!-- -->**Checking timing edge cases.**\n\n<!-- -->**Reviewing design assumptions.**\n\n<!-- -->**Checking edge cases.**\n\n<!-- -->**Reviewing synthesis constraints.**\n\n<!-- -->**Checking synthesis timing.**\n\n<!-- -->**Checking synthesis timing details.**\n\n<!-- -->**Reviewing synthesis timing concerns.**\n\n<!-- -->**Checking reset handling.**\n\n<!-- -->**Planning the verification approach.**\n\n<!-- -->**Checking reset behavior.**\n\n<!-- -->**Planning reset handling.**\n\n<!-- -->**Checking reset edge cases.**\n\n<!-- -->**Reviewing design tradeoffs.**\n\n<!-- -->**Checking reset and capacity.**\n\n<!-- -->**Reviewing design details.**\n\n<!-- -->**Checking design correctness.**\n\n<!-- -->**Reviewing implementation details.**\n\n<!-- -->**Finalizing the design.**\n\n<!-- -->Designed a Gray-pointer async FIFO with synchronous synchronizers and reset handling, but not yet tested.",
+ "sv": "experiments/openweights/d_ca04/ergo__s01.sv",
+ "sv_sha256_16": "97bf2affd4f23693",
+ "cost_usd": 0.1165747
+}
